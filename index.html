@@ -3,6 +3,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Indolima Convention 2027 — Convention Hub &amp; Booklet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
   <script id="tailwind-config">
 /** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -270,11 +272,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <button type="button" data-jump-view="booklet" class="text-left p-gutter-lg rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
               <div class="flex items-center justify-between">
                 <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">menu_book</span>
-                <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">21 HALAMAN</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
               </div>
               <div>
                 <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Booklet Convention 2027</h3>
-                <p class="font-body text-body-sm" data-design-text-token="body-sm">Buka seluruh halaman booklet termasuk personalisasi karikatur Halaman 3, True Colours &amp; SINCERE.</p>
+                <p class="font-body text-body-sm" data-design-text-token="body-sm">Buka seluruh halaman booklet termasuk personalisasi karikatur, True Colours &amp; SINCERE.</p>
               </div>
             </button>
           </div>
@@ -1670,14 +1672,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           const isOk = opt.getAttribute('data-ok') === 'true';
           quizOpts.filter(o => o.getAttribute('data-hq') === qIdx).forEach(o => {
             o.classList.remove(
-              'bg-light-primary',
-              'text-light-on-primary',
+              'bg-light-secondary-container',
+              'text-light-on-secondary-container',
               'border-light-primary'
             );
             o.classList.add('bg-light-surface', 'border-light-outline-variant');
           });
           opt.classList.remove('bg-light-surface', 'border-light-outline-variant');
-          opt.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+          opt.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container', 'border-light-primary');
           quizAnswers[qIdx] = isOk;
           updateQuizScore();
         });
@@ -1870,19 +1872,49 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           ['E', 'checkin-empathy', 'challenge-empathy']
         ];
         const reflectionNote = readText('checkin-reflection-note', '-');
+        const challenges = sincereKeys.map(([, , chId]) => readText(chId, '-'));
+        const checkins = sincereKeys.map(([, checkinId]) => readText(checkinId, '-'));
         const sincereSummary = sincereKeys.map(([lbl, checkinId, chId]) => {
           const ch = readText(chId, '-');
           const ci = readText(checkinId, '-');
           return lbl + ' [Challenge: ' + ch + ' | Check-In: ' + ci + ']';
         }).join(' · ') + (reflectionNote !== '-' ? ' · Refleksi Pribadi: ' + reflectionNote : '');
 
-        const actions = [
-          '1. ' + readText('promise-action-1', '-'),
-          '2. ' + readText('promise-action-2', '-'),
-          '3. ' + readText('promise-action-3', '-'),
-          '4. ' + readText('promise-action-4', '-'),
-          '5. ' + readText('promise-action-5', '-')
-        ].join(' · ');
+        const actionsList = [
+          readText('promise-action-1', '-'),
+          readText('promise-action-2', '-'),
+          readText('promise-action-3', '-'),
+          readText('promise-action-4', '-'),
+          readText('promise-action-5', '-')
+        ];
+        const actions = actionsList.map((act, idx) => (idx + 1) + '. ' + act).join(' · ');
+
+        const stampsList = stamps.map(st => st.classList.contains('stamped'));
+        const quizChoices = [0, 1, 2, 3, 4, 5, 6].map(qIdx => {
+          const chosen = quizOpts.find(btn => btn.dataset.hq === String(qIdx) && btn.classList.contains('bg-light-secondary-container'));
+          if (!chosen) return '';
+          return chosen.textContent.trim().charAt(0);
+        });
+
+        function compressImgToDataUrl(selector, maxW, quality, grayscale) {
+          try {
+            const img = document.querySelector(selector);
+            if (!img || !img.naturalWidth) return '';
+            const scale = Math.min(1, maxW / img.naturalWidth);
+            const w = Math.max(1, Math.round(img.naturalWidth * scale));
+            const h = Math.max(1, Math.round(img.naturalHeight * scale));
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return '';
+            if (grayscale) ctx.filter = 'grayscale(100%) contrast(115%)';
+            ctx.drawImage(img, 0, 0, w, h);
+            return canvas.toDataURL('image/jpeg', quality);
+          } catch (err) {
+            return '';
+          }
+        }
 
         return {
           timestamp,
@@ -1901,10 +1933,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           mantra: readText('page3-mantra', '-'),
           promise: readText('promise-statement', '-'),
           actions,
+          actionsList,
+          challenges,
+          checkins,
+          reflectionNote,
+          stampsList,
+          quizChoices,
           sincereSummary,
           buddy: readText('promise-buddy', '-'),
           promiseDate: readText('promise-date', '-'),
-          sign: readText('promise-sign', '-')
+          sign: readText('promise-sign', '-'),
+          imgCover: compressImgToDataUrl('img[alt="Cover Convention Indolima"]', 420, 0.7, true),
+          imgOpening: compressImgToDataUrl('img[alt="Potret Kepemimpinan"]', 320, 0.7, true),
+          imgAvatar: compressImgToDataUrl('#caricature-preview', 320, 0.75, false),
+          imgBridge: compressImgToDataUrl('img[alt="Kolaborasi Tim"]', 420, 0.68, true),
+          imgSafety: compressImgToDataUrl('img[alt="Field Note Safety"]', 380, 0.68, true)
         };
       }
 
@@ -1913,13 +1956,123 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const btnOpenPdf = document.getElementById('btn-open-pdf-booklet');
       const submitStatus = document.getElementById('booklet-submit-status');
 
+      async function buildBookletPdfBase64(onProgress) {
+        if (!window.html2canvas || !window.jspdf || !window.jspdf.jsPDF) return '';
+        const sheets = Array.from(document.querySelectorAll('#view-booklet article.a5-sheet'));
+        if (!sheets.length) return '';
+
+        const pdf = new window.jspdf.jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a5', compress: true });
+        for (let i = 0; i < sheets.length; i++) {
+          if (onProgress) onProgress(i + 1, sheets.length);
+          const sheet = sheets[i];
+          const canvas = await window.html2canvas(sheet, {
+            scale: 1.25,
+            useCORS: true,
+            allowTaint: true,
+            backgroundColor: '#ffffff',
+            logging: false,
+            onclone: (clonedDoc) => {
+              const fields = clonedDoc.querySelectorAll('#view-booklet input, #view-booklet textarea');
+              fields.forEach(el => {
+                if (el.type === 'range' || el.type === 'file' || el.type === 'hidden') return;
+                const div = clonedDoc.createElement('div');
+                div.className = el.className;
+                div.style.cssText = el.style.cssText + ';white-space:pre-wrap;word-break:break-word;min-height:' + (el.offsetHeight || 28) + 'px;display:block;';
+                div.textContent = el.value || '';
+                if (el.parentNode) el.parentNode.replaceChild(div, el);
+              });
+              const uploadBtns = clonedDoc.querySelectorAll('label[for="upload-caricature"]');
+              uploadBtns.forEach(btn => { btn.style.display = 'none'; });
+            }
+          });
+          const imgData = canvas.toDataURL('image/jpeg', 0.78);
+          if (i > 0) pdf.addPage('a5', 'portrait');
+          pdf.addImage(imgData, 'JPEG', 0, 0, 148, 210, undefined, 'FAST');
+        }
+        const dataUri = pdf.output('datauristring');
+        return dataUri.indexOf(',') >= 0 ? dataUri.split(',')[1] : '';
+      }
+
+      const REQUIRED_CHALLENGE_IDS = [
+        'challenge-safety', 'challenge-integrity', 'challenge-nimbleness',
+        'challenge-commitment', 'challenge-excellence', 'challenge-respect', 'challenge-empathy'
+      ];
+      const REQUIRED_CHECKIN_IDS = [
+        'checkin-safety', 'checkin-integrity', 'checkin-nimbleness',
+        'checkin-commitment', 'checkin-excellence', 'checkin-respect', 'checkin-empathy',
+        'checkin-reflection-note'
+      ];
+      const REQUIRED_PROMISE_IDS = [
+        'promise-statement',
+        'promise-action-1', 'promise-action-2', 'promise-action-3', 'promise-action-4', 'promise-action-5',
+        'promise-buddy', 'promise-date', 'promise-sign'
+      ];
+
+      function isFieldFilled(id) {
+        const el = document.getElementById(id);
+        return Boolean(el && String(el.value || '').trim().length > 0);
+      }
+
+      function validateBookletCompleteness() {
+        const missingSections = [];
+        if (REQUIRED_CHALLENGE_IDS.some(id => !isFieldFilled(id))) {
+          missingSections.push('Challenge SINCERE (Hal 09–15)');
+        }
+        const answeredMission = [0, 1, 2, 3, 4, 5, 6].filter(qIdx =>
+          quizOpts.some(btn => btn.dataset.hq === String(qIdx) && btn.classList.contains('bg-light-secondary-container'))
+        ).length;
+        if (answeredMission < 7) {
+          missingSections.push('Misi Ksatria ' + answeredMission + '/7 (Hal 17–18)');
+        }
+        if (REQUIRED_CHECKIN_IDS.some(id => !isFieldFilled(id))) {
+          missingSections.push('SINCERE in Action & Refleksi (Hal 19)');
+        }
+        if (REQUIRED_PROMISE_IDS.some(id => !isFieldFilled(id))) {
+          missingSections.push('My 2027 Promise (Hal 20)');
+        }
+
+        const isComplete = missingSections.length === 0;
+        if (btnSubmitBooklet) {
+          btnSubmitBooklet.disabled = !isComplete;
+          btnSubmitBooklet.classList.toggle('opacity-50', !isComplete);
+          btnSubmitBooklet.classList.toggle('cursor-not-allowed', !isComplete);
+        }
+        if (submitStatus && !submitStatus.dataset.submitted) {
+          submitStatus.textContent = isComplete
+            ? 'Semua isian booklet sudah lengkap! Klik Submit Isian Booklet untuk mengirim ke HR dan mengunduh PDF Anda.'
+            : 'Lengkapi seluruh isian booklet terlebih dahulu agar tombol Submit aktif. Belum lengkap: ' + missingSections.join(', ') + '.';
+        }
+        return isComplete;
+      }
+
+      const bookletContainer = document.getElementById('view-booklet');
+      if (bookletContainer) {
+        bookletContainer.addEventListener('input', validateBookletCompleteness);
+        bookletContainer.addEventListener('change', validateBookletCompleteness);
+      }
+      quizOpts.forEach(btn => {
+        btn.addEventListener('click', () => setTimeout(validateBookletCompleteness, 0));
+      });
+      validateBookletCompleteness();
+
       if (btnSubmitBooklet) {
         btnSubmitBooklet.addEventListener('click', async () => {
+          if (!validateBookletCompleteness()) return;
+          if (submitStatus) submitStatus.dataset.submitted = 'true';
           const entry = collectBookletData();
           saveHrRow(entry);
 
           if (btnOpenPdf) btnOpenPdf.hidden = true;
-          if (submitStatus) submitStatus.textContent = 'Mengirim isian booklet "' + entry.name + '" & membuat PDF pribadi...';
+          try {
+            const pdfBase64 = await buildBookletPdfBase64((cur, total) => {
+              if (submitStatus) submitStatus.textContent = 'Menyiapkan PDF desain asli booklet "' + entry.name + '" (halaman ' + cur + '/' + total + ')...';
+            });
+            if (pdfBase64) entry.pdfBase64 = pdfBase64;
+          } catch (pdfBuildErr) {
+            console.warn('Fallback ke PDF server:', pdfBuildErr);
+          }
+
+          if (submitStatus) submitStatus.textContent = 'Mengirim isian & menyimpan PDF booklet "' + entry.name + '" ke Google Drive HR...';
           try {
             const res = await fetch(HR_WEBHOOK_URL, {
               method: 'POST',
