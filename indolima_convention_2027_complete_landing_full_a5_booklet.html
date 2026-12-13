@@ -1870,19 +1870,49 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           ['E', 'checkin-empathy', 'challenge-empathy']
         ];
         const reflectionNote = readText('checkin-reflection-note', '-');
+        const challenges = sincereKeys.map(([, , chId]) => readText(chId, '-'));
+        const checkins = sincereKeys.map(([, checkinId]) => readText(checkinId, '-'));
         const sincereSummary = sincereKeys.map(([lbl, checkinId, chId]) => {
           const ch = readText(chId, '-');
           const ci = readText(checkinId, '-');
           return lbl + ' [Challenge: ' + ch + ' | Check-In: ' + ci + ']';
         }).join(' · ') + (reflectionNote !== '-' ? ' · Refleksi Pribadi: ' + reflectionNote : '');
 
-        const actions = [
-          '1. ' + readText('promise-action-1', '-'),
-          '2. ' + readText('promise-action-2', '-'),
-          '3. ' + readText('promise-action-3', '-'),
-          '4. ' + readText('promise-action-4', '-'),
-          '5. ' + readText('promise-action-5', '-')
-        ].join(' · ');
+        const actionsList = [
+          readText('promise-action-1', '-'),
+          readText('promise-action-2', '-'),
+          readText('promise-action-3', '-'),
+          readText('promise-action-4', '-'),
+          readText('promise-action-5', '-')
+        ];
+        const actions = actionsList.map((act, idx) => (idx + 1) + '. ' + act).join(' · ');
+
+        const stampsList = stamps.map(st => st.classList.contains('stamped'));
+        const quizChoices = [0, 1, 2, 3, 4, 5, 6].map(qIdx => {
+          const chosen = quizOpts.find(btn => btn.dataset.hq === String(qIdx) && btn.classList.contains('bg-light-secondary-container'));
+          if (!chosen) return '';
+          return chosen.textContent.trim().charAt(0);
+        });
+
+        function compressImgToDataUrl(selector, maxW, quality, grayscale) {
+          try {
+            const img = document.querySelector(selector);
+            if (!img || !img.naturalWidth) return '';
+            const scale = Math.min(1, maxW / img.naturalWidth);
+            const w = Math.max(1, Math.round(img.naturalWidth * scale));
+            const h = Math.max(1, Math.round(img.naturalHeight * scale));
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return '';
+            if (grayscale) ctx.filter = 'grayscale(100%) contrast(115%)';
+            ctx.drawImage(img, 0, 0, w, h);
+            return canvas.toDataURL('image/jpeg', quality);
+          } catch (err) {
+            return '';
+          }
+        }
 
         return {
           timestamp,
@@ -1901,10 +1931,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           mantra: readText('page3-mantra', '-'),
           promise: readText('promise-statement', '-'),
           actions,
+          actionsList,
+          challenges,
+          checkins,
+          reflectionNote,
+          stampsList,
+          quizChoices,
           sincereSummary,
           buddy: readText('promise-buddy', '-'),
           promiseDate: readText('promise-date', '-'),
-          sign: readText('promise-sign', '-')
+          sign: readText('promise-sign', '-'),
+          imgCover: compressImgToDataUrl('img[alt="Cover Convention Indolima"]', 420, 0.7, true),
+          imgOpening: compressImgToDataUrl('img[alt="Potret Kepemimpinan"]', 320, 0.7, true),
+          imgAvatar: compressImgToDataUrl('#caricature-preview', 320, 0.75, false),
+          imgBridge: compressImgToDataUrl('img[alt="Kolaborasi Tim"]', 420, 0.68, true),
+          imgSafety: compressImgToDataUrl('img[alt="Field Note Safety"]', 380, 0.68, true)
         };
       }
 
