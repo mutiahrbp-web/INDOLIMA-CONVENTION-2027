@@ -3,6 +3,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Indolima Convention 2027 — Convention Hub &amp; Booklet</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
   <script id="tailwind-config">
 /** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -1954,13 +1956,58 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const btnOpenPdf = document.getElementById('btn-open-pdf-booklet');
       const submitStatus = document.getElementById('booklet-submit-status');
 
+      async function buildBookletPdfBase64(onProgress) {
+        if (!window.html2canvas || !window.jspdf || !window.jspdf.jsPDF) return '';
+        const sheets = Array.from(document.querySelectorAll('#view-booklet article.a5-sheet'));
+        if (!sheets.length) return '';
+
+        const pdf = new window.jspdf.jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a5', compress: true });
+        for (let i = 0; i < sheets.length; i++) {
+          if (onProgress) onProgress(i + 1, sheets.length);
+          const sheet = sheets[i];
+          const canvas = await window.html2canvas(sheet, {
+            scale: 1.5,
+            useCORS: true,
+            backgroundColor: '#ffffff',
+            logging: false,
+            onclone: (clonedDoc) => {
+              const fields = clonedDoc.querySelectorAll('#view-booklet input, #view-booklet textarea');
+              fields.forEach(el => {
+                if (el.type === 'range' || el.type === 'file' || el.type === 'hidden') return;
+                const div = clonedDoc.createElement('div');
+                div.className = el.className;
+                div.style.cssText = el.style.cssText + ';white-space:pre-wrap;word-break:break-word;min-height:' + (el.offsetHeight || 28) + 'px;display:block;';
+                div.textContent = el.value || '';
+                if (el.parentNode) el.parentNode.replaceChild(div, el);
+              });
+              const uploadBtns = clonedDoc.querySelectorAll('label[for="upload-caricature"]');
+              uploadBtns.forEach(btn => { btn.style.display = 'none'; });
+            }
+          });
+          const imgData = canvas.toDataURL('image/jpeg', 0.84);
+          if (i > 0) pdf.addPage('a5', 'portrait');
+          pdf.addImage(imgData, 'JPEG', 0, 0, 148, 210, undefined, 'FAST');
+        }
+        const dataUri = pdf.output('datauristring');
+        return dataUri.indexOf(',') >= 0 ? dataUri.split(',')[1] : '';
+      }
+
       if (btnSubmitBooklet) {
         btnSubmitBooklet.addEventListener('click', async () => {
           const entry = collectBookletData();
           saveHrRow(entry);
 
           if (btnOpenPdf) btnOpenPdf.hidden = true;
-          if (submitStatus) submitStatus.textContent = 'Mengirim isian booklet "' + entry.name + '" & membuat PDF pribadi...';
+          try {
+            const pdfBase64 = await buildBookletPdfBase64((cur, total) => {
+              if (submitStatus) submitStatus.textContent = 'Menyiapkan PDF desain asli booklet "' + entry.name + '" (halaman ' + cur + '/' + total + ')...';
+            });
+            if (pdfBase64) entry.pdfBase64 = pdfBase64;
+          } catch (pdfBuildErr) {
+            console.warn('Fallback ke PDF server:', pdfBuildErr);
+          }
+
+          if (submitStatus) submitStatus.textContent = 'Mengirim isian & menyimpan PDF booklet "' + entry.name + '" ke Google Drive HR...';
           try {
             const res = await fetch(HR_WEBHOOK_URL, {
               method: 'POST',
