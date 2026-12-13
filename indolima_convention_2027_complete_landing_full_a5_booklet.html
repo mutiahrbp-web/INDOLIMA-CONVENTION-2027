@@ -272,11 +272,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <button type="button" data-jump-view="booklet" class="text-left p-gutter-lg rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
               <div class="flex items-center justify-between">
                 <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">menu_book</span>
-                <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">21 HALAMAN</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
               </div>
               <div>
                 <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Booklet Convention 2027</h3>
-                <p class="font-body text-body-sm" data-design-text-token="body-sm">Buka seluruh halaman booklet termasuk personalisasi karikatur Halaman 3, True Colours &amp; SINCERE.</p>
+                <p class="font-body text-body-sm" data-design-text-token="body-sm">Buka seluruh halaman booklet termasuk personalisasi karikatur, True Colours &amp; SINCERE.</p>
               </div>
             </button>
           </div>
@@ -1966,8 +1966,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           if (onProgress) onProgress(i + 1, sheets.length);
           const sheet = sheets[i];
           const canvas = await window.html2canvas(sheet, {
-            scale: 1.5,
+            scale: 1.25,
             useCORS: true,
+            allowTaint: true,
             backgroundColor: '#ffffff',
             logging: false,
             onclone: (clonedDoc) => {
@@ -1984,7 +1985,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               uploadBtns.forEach(btn => { btn.style.display = 'none'; });
             }
           });
-          const imgData = canvas.toDataURL('image/jpeg', 0.84);
+          const imgData = canvas.toDataURL('image/jpeg', 0.78);
           if (i > 0) pdf.addPage('a5', 'portrait');
           pdf.addImage(imgData, 'JPEG', 0, 0, 148, 210, undefined, 'FAST');
         }
@@ -1992,8 +1993,72 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         return dataUri.indexOf(',') >= 0 ? dataUri.split(',')[1] : '';
       }
 
+      const REQUIRED_CHALLENGE_IDS = [
+        'challenge-safety', 'challenge-integrity', 'challenge-nimbleness',
+        'challenge-commitment', 'challenge-excellence', 'challenge-respect', 'challenge-empathy'
+      ];
+      const REQUIRED_CHECKIN_IDS = [
+        'checkin-safety', 'checkin-integrity', 'checkin-nimbleness',
+        'checkin-commitment', 'checkin-excellence', 'checkin-respect', 'checkin-empathy',
+        'checkin-reflection-note'
+      ];
+      const REQUIRED_PROMISE_IDS = [
+        'promise-statement',
+        'promise-action-1', 'promise-action-2', 'promise-action-3', 'promise-action-4', 'promise-action-5',
+        'promise-buddy', 'promise-date', 'promise-sign'
+      ];
+
+      function isFieldFilled(id) {
+        const el = document.getElementById(id);
+        return Boolean(el && String(el.value || '').trim().length > 0);
+      }
+
+      function validateBookletCompleteness() {
+        const missingSections = [];
+        if (REQUIRED_CHALLENGE_IDS.some(id => !isFieldFilled(id))) {
+          missingSections.push('Challenge SINCERE (Hal 09–15)');
+        }
+        const answeredMission = [0, 1, 2, 3, 4, 5, 6].filter(qIdx =>
+          quizOpts.some(btn => btn.dataset.hq === String(qIdx) && btn.classList.contains('bg-light-secondary-container'))
+        ).length;
+        if (answeredMission < 7) {
+          missingSections.push('Misi Ksatria ' + answeredMission + '/7 (Hal 17–18)');
+        }
+        if (REQUIRED_CHECKIN_IDS.some(id => !isFieldFilled(id))) {
+          missingSections.push('SINCERE in Action & Refleksi (Hal 19)');
+        }
+        if (REQUIRED_PROMISE_IDS.some(id => !isFieldFilled(id))) {
+          missingSections.push('My 2027 Promise (Hal 20)');
+        }
+
+        const isComplete = missingSections.length === 0;
+        if (btnSubmitBooklet) {
+          btnSubmitBooklet.disabled = !isComplete;
+          btnSubmitBooklet.classList.toggle('opacity-50', !isComplete);
+          btnSubmitBooklet.classList.toggle('cursor-not-allowed', !isComplete);
+        }
+        if (submitStatus && !submitStatus.dataset.submitted) {
+          submitStatus.textContent = isComplete
+            ? 'Semua isian booklet sudah lengkap! Klik Submit Isian Booklet untuk mengirim ke HR dan mengunduh PDF Anda.'
+            : 'Lengkapi seluruh isian booklet terlebih dahulu agar tombol Submit aktif. Belum lengkap: ' + missingSections.join(', ') + '.';
+        }
+        return isComplete;
+      }
+
+      const bookletContainer = document.getElementById('view-booklet');
+      if (bookletContainer) {
+        bookletContainer.addEventListener('input', validateBookletCompleteness);
+        bookletContainer.addEventListener('change', validateBookletCompleteness);
+      }
+      quizOpts.forEach(btn => {
+        btn.addEventListener('click', () => setTimeout(validateBookletCompleteness, 0));
+      });
+      validateBookletCompleteness();
+
       if (btnSubmitBooklet) {
         btnSubmitBooklet.addEventListener('click', async () => {
+          if (!validateBookletCompleteness()) return;
+          if (submitStatus) submitStatus.dataset.submitted = 'true';
           const entry = collectBookletData();
           saveHrRow(entry);
 
