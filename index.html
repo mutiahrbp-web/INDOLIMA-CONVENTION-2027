@@ -1313,7 +1313,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
           <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
             <span class="font-label text-label-sm uppercase text-light-primary">08 / INTERACTIVE MISSION</span>
-            <span id="hub-quiz-score" class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">SKOR: 0 / 7</span>
+            <span id="hub-quiz-score" class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">TERJAWAB: 0 / 7</span>
           </header>
           <div class="my-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-center">
             <h2 class="font-display text-headline-lg text-light-primary">WHAT WOULD A KSATRIA DO?</h2>
@@ -1661,8 +1661,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const quizScoreEl = document.getElementById('hub-quiz-score');
       const quizAnswers = {};
       function updateQuizScore() {
-        const correct = Object.values(quizAnswers).filter(Boolean).length;
-        if (quizScoreEl) quizScoreEl.textContent = 'SKOR: ' + correct + ' / 7';
+        const answered = Object.keys(quizAnswers).length;
+        if (quizScoreEl) quizScoreEl.textContent = 'TERJAWAB: ' + answered + ' / 7';
       }
       quizOpts.forEach(opt => {
         opt.addEventListener('click', () => {
@@ -1670,20 +1670,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           const isOk = opt.getAttribute('data-ok') === 'true';
           quizOpts.filter(o => o.getAttribute('data-hq') === qIdx).forEach(o => {
             o.classList.remove(
-              'bg-light-secondary-container',
-              'text-light-on-secondary-container',
-              'border-light-primary',
-              'bg-light-error-container',
-              'text-light-on-error-container'
+              'bg-light-primary',
+              'text-light-on-primary',
+              'border-light-primary'
             );
             o.classList.add('bg-light-surface', 'border-light-outline-variant');
           });
           opt.classList.remove('bg-light-surface', 'border-light-outline-variant');
-          if (isOk) {
-            opt.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container', 'border-light-primary');
-          } else {
-            opt.classList.add('bg-light-error-container', 'text-light-on-error-container');
-          }
+          opt.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
           quizAnswers[qIdx] = isOk;
           updateQuizScore();
         });
