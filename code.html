@@ -1,0 +1,1874 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indolima Convention 2027 — Landing Page &amp; Full A5 Booklet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#D4DC3B',
+        'tc-orange': '#E86A24',
+        'tc-gold': '#B8860B',
+        'tc-green': '#2E8B57',
+        'tc-blue': '#23479E',
+        'light-primary': '#002F83',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#23479E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5E6300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0E847',
+        'light-on-secondary-container': '#1B1D00',
+        'light-tertiary': '#5C2600',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#803700',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DAD9E1',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3FB',
+        'light-surface-container': '#EEEDF5',
+        'light-surface-container-high': '#E8E7EF',
+        'light-surface-container-highest': '#E2E2EA',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#E0E2F0',
+        'light-on-surface-variant': '#444652',
+        'light-outline': '#747683',
+        'light-outline-variant': '#C4C6D4',
+        'light-inverse-surface': '#2F3036',
+        'light-inverse-on-surface': '#F1F0F8',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A77',
+        'dark-primary-container': '#23479E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#C7CF2D',
+        'dark-on-secondary': '#1B1D00',
+        'dark-secondary-container': '#A8B000',
+        'dark-on-secondary-container': '#1B1D00',
+        'dark-tertiary': '#FFB68E',
+        'dark-on-tertiary': '#542200',
+        'dark-tertiary-container': '#803700',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121319',
+        'dark-on-background': '#E2E2EA',
+        'dark-surface': '#121319',
+        'dark-surface-dim': '#121319',
+        'dark-surface-bright': '#38393F',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#1E1F25',
+        'dark-surface-container-high': '#282A30',
+        'dark-surface-container-highest': '#33343B',
+        'dark-on-surface': '#E2E2EA',
+        'dark-surface-variant': '#444652',
+        'dark-on-surface-variant': '#C4C6D4',
+        'dark-outline': '#8E909D',
+        'dark-outline-variant': '#444652',
+        'dark-inverse-surface': '#E2E2EA',
+        'dark-inverse-on-surface': '#2F3036',
+        'dark-inverse-primary': '#3859B1',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bitter"', 'sans-serif'],
+        'headline': ['"Bitter"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'page-turn': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'page-turn': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'page-turn': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .a5-sheet {
+      aspect-ratio: 148 / 210;
+      box-shadow: 0 12px 32px rgba(0, 23, 75, 0.10);
+    }
+    .edit-active [contenteditable="true"] {
+      outline: 1px dashed rgba(0, 47, 131, 0.35);
+      outline-offset: 2px;
+      border-radius: 2px;
+      cursor: text;
+    }
+    .edit-active [contenteditable="true"]:focus {
+      outline: 2px solid #002F83;
+      background-color: rgba(224, 232, 71, 0.14);
+    }
+    .caricature-filter {
+      filter: contrast(1.18) saturate(1.25);
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-background font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded bg-light-primary/10 text-light-primary border border-light-primary/20 font-label text-label-sm uppercase">
+          INDOLIMA 2027
+        </span>
+        <div>
+          <h1 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">
+            Convention Hub &amp; A5 Booklet
+          </h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Sentul · 14–15 Desember 2026
+          </p>
+        </div>
+      </div>
+
+      <!-- Primary View Switcher -->
+      <nav aria-label="Navigasi Utama Convention" class="flex flex-wrap items-center gap-gutter-xs">
+        <button type="button" data-view-btn="landing" class="view-tab px-gutter-md py-gutter-xs rounded font-label text-label-lg bg-light-primary text-light-on-primary transition-colors duration-state-change">
+          Landing &amp; Cover
+        </button>
+        <button type="button" data-view-btn="schedule" class="view-tab px-gutter-md py-gutter-xs rounded font-label text-label-lg bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+          Schedule, Guide &amp; Rules
+        </button>
+        <button type="button" data-view-btn="booklet" class="view-tab px-gutter-md py-gutter-xs rounded font-label text-label-lg bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+          Booklet Convention 2027 (Semua Halaman)
+        </button>
+      </nav>
+
+      <!-- Edit Mode Toggle (shown only in Booklet view) -->
+      <button id="btn-toggle-edit" type="button" hidden data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-accent-lime transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+        <span id="label-edit-mode" class="font-label text-label-lg" data-design-text-token="label-lg">Mode Edit: Aktif</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="hub-workspace" class="flex-1 py-gutter-lg px-gutter-md md:px-gutter-xl edit-active">
+
+    <!-- ========================================================= -->
+    <!-- VIEW 1: LANDING PAGE & COVER + KEYNOTE & SKETCH SPEAKERS  -->
+    <!-- ========================================================= -->
+    <section id="view-landing" class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+
+      <!-- Hero: A5 Magazine Cover + Landing Action Panel -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left: Editable A5 Cover -->
+        <div class="lg:col-span-5 flex justify-center">
+          <article class="a5-sheet w-full max-w-sm bg-light-surface border border-light-outline-variant flex flex-col justify-between overflow-hidden">
+            <div class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">THE INDOLIMA GROUP</span>
+              <span class="font-label text-label-sm uppercase bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">CONVENTION 2027</span>
+            </div>
+
+            <div class="relative flex-1 bg-light-surface-container-high overflow-hidden flex flex-col justify-end">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPJQasbRqiSGURvyfZTwaj_ZsTCbvFfINMPAkwCWJcSxXXJdtqjhEEFuvE82rcXvP7cWb9kAJXZMg9vUw3BvNuC4Yv-tW9X5Mr4tX6vqhrFVuAvJinCYWoM7UlpavKtrpgX9VL8Dwf6-UObkhyMu7mbxIpu_zeh5q1ZbdWFTOlG3bPeUpwNKgAtdqM8r7DA_WbfQYF_tK1fSToytLuf_Qpm-w6HJ62mwUUEQOEwIDGl7Ql87t2Swq9bohEnPkSUQ" alt="Cover Indolima Convention 2027" class="w-full flex-1 object-cover grayscale contrast-125">
+              <div class="bg-light-primary-container text-light-on-primary-container p-gutter-lg">
+                <h2 class="font-display text-display-lg-mobile text-light-on-primary-container leading-none mb-gutter-xs" data-design-text-token="display-lg-mobile">
+                  KSATRIA<br>IDENTITY
+                </h2>
+                <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
+                  Growth Beyond Expectation · Who We Are. How We Work.
+                </p>
+              </div>
+            </div>
+
+            <footer class="bg-light-secondary-container text-light-on-secondary-container px-gutter-lg py-gutter-sm flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">SENTUL · 14–15 DESEMBER 2026</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">COVER · 01</span>
+            </footer>
+          </article>
+        </div>
+
+        <!-- Right: Landing Navigation Hub -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">
+              PORTAL PESERTA · INDOLIMA GROUP 2027
+            </span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-light-primary leading-tight" data-design-text-token="display-lg">
+              GROWTH BEYOND EXPECTATION.
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Buku panduan resmi Indolima Group Convention 2027. Jelajahi jadwal acara, tata tertib, profil pembicara, serta booklet interaktif Ksatria.
+            </p>
+          </div>
+
+          <!-- Primary Active Choices -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <button type="button" data-jump-view="schedule" class="text-left p-gutter-lg rounded-md bg-light-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">event_note</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">arrow_forward</span>
+              </div>
+              <div>
+                <h3 class="font-headline text-headline-md text-light-primary mb-gutter-xs" data-design-text-token="headline-md">Schedule, Guide &amp; House Rules</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Rundown Day 1 &amp; Day 2, panduan titik kumpul &amp; dress code, serta 6 tata tertib peserta.</p>
+              </div>
+            </button>
+
+            <button type="button" data-jump-view="booklet" class="text-left p-gutter-lg rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">menu_book</span>
+                <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">21 HALAMAN</span>
+              </div>
+              <div>
+                <h3 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">Booklet Convention 2027</h3>
+                <p class="font-body text-body-sm" data-design-text-token="body-sm">Buka seluruh halaman booklet termasuk personalisasi karikatur Halaman 3, True Colours &amp; SINCERE.</p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Keynote Speakers Section (On Landing Page) -->
+      <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase text-light-primary block mb-gutter-xs" data-design-text-token="label-sm">KEYNOTE &amp; PEMBICARA UTAMA</span>
+            <h3 class="font-display text-headline-lg text-light-primary" data-design-text-token="headline-lg">KEYNOTE SPEAKERS 2027</h3>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Keynote utama Indolima Group &amp; jajaran pembicara materi.
+          </p>
+        </div>
+
+        <!-- 2 Main Keynote Speakers -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <article class="p-gutter-md rounded-sm bg-light-primary text-light-on-primary grid grid-cols-12 gap-gutter-md items-center">
+            <div class="col-span-4 rounded-sm overflow-hidden bg-light-surface aspect-[3/4] flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcVBXrIIhSPk67semAuPG8BrD9-rlDB2tSm2tqAxfsAXIotgrAQbH8W8OKPccG1MQUBRWqw0uwrPXm33Z61-tFBS87HKaiV5AyAExGS4-fgMHb9M22-tN1AwIWAp7tWXms0vKBArxGSWB1Aod038vBe_MmzYeM6QM71jslGOhZU528JWmxL64565NPffWDWNlOQXURi2eCvbBc4azMDeL4T5-T9fMiiUukZAMA7ZYX-qkpkQ" alt="Bpk. Tito Kadaryanto" class="w-full h-full object-contain">
+            </div>
+            <div class="col-span-8 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm self-start" data-design-text-token="label-sm">KEYNOTE SPEAKER 01</span>
+              <h4 class="font-headline text-headline-md" data-design-text-token="headline-md">Bpk. Tito Kadaryanto</h4>
+              <p class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Presiden Direktur Indolima Group</p>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">Sambutan, Profitable Growth, Trust &amp; Governance, serta Target 2027.</p>
+            </div>
+          </article>
+
+          <article class="p-gutter-md rounded-sm bg-light-secondary-container text-light-on-secondary-container grid grid-cols-12 gap-gutter-md items-center">
+            <div class="col-span-4 rounded-sm overflow-hidden bg-light-surface aspect-[3/4] flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDQtpxeE7ZUxS81k81qB2XGC_wiSh4w2pau7Ld0VE0Zk5ro2C5AcroF65uuj5HDE8ADokzjQyCjv8KcsZFncPdm_4GpXlZocphM-Me0aNmV7jnsXB9FvzMgu6qrCK9s7xRZuN0BJSIISd-1JPFrOWHd3t0dPIJ2-vyVOT4tWndPFLYlwKmZRrPIQN0i_Ia8QZW4S_YI16cI-fde4aqA8DByfi0_p22TSZVEMrHYHgoaC8jxA" alt="Bpk. Miko Hendra Kusmanto" class="w-full h-full object-contain">
+            </div>
+            <div class="col-span-8 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm self-start" data-design-text-token="label-sm">KEYNOTE SPEAKER 02</span>
+              <h4 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Bpk. Miko Hendra Kusmanto</h4>
+              <p class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Direktur Operational &amp; Compliance Indolima Group</p>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">Workshop Profitable Growth &amp; Pemaparan Target Indolima 2027.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Other Speakers (Sketch Portraits) -->
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-on-surface-variant block mb-gutter-sm" data-design-text-token="label-sm">PEMBICARA MATERI &amp; STRATEGI</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-sm">
+            <article class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+              <div class="w-20 shrink-0 aspect-[3/4] rounded-sm overflow-hidden bg-light-surface flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbvE6vy1dVS-nRl1PaFPM9EOJsmlJL6lI3l5kGo70w2IJUPu1yoNohPRSasqbdOf85dgMvdkICE2f1IYBn3oOI7PFwWp8gDIzWe3fFLw7haoIZZENp5uo8fgY7g7fISJt-Gied6tmz9ReOz5Ankd_F7X_d3bW5DiyvuB3UCCMYb1xTki9tAK-urttumdGboIARMvuON3_0I_F6w8T-MY-M8JFuifpllF9Ym4TL3dn6CNkxGVWuDWzjX0M" alt="Sketch Bpk. Tri Wahyu C" class="w-full h-full object-contain">
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <p class="font-headline text-title-md text-light-primary leading-tight">Bpk. Tri Wahyu C</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Materi · Excellent Execution</p>
+              </div>
+            </article>
+
+            <article class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+              <div class="w-20 shrink-0 aspect-[3/4] rounded-sm overflow-hidden bg-light-surface flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4_TP9fFWq0pE62WPRtevJHJAejXsFbjbnaIZGjk2B119oVsrPgGNkNui9eQEo8Qw-Fq1-iAlmPzBwkJrhPtZ88qwycLA86MPbjsVCLpok5j3aZwuDzOW_JjaMsCpKEQzwJ30hBo8xjOKL1seK4mvzycuem9dW-qycbGXwluGhCptFgECyuNAB7QSZwCd1ujoIC-B-9semTuxeHis-36jzjhKZDjNWxixqcpR91DhIPrrrvO3omA" alt="Sketch Ibu Auliya" class="w-full h-full object-contain">
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <p class="font-headline text-title-md text-light-primary leading-tight">Ibu Auliya</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Materi · Digital &amp; Data Driven</p>
+              </div>
+            </article>
+
+            <article class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+              <div class="w-20 shrink-0 aspect-[3/4] rounded-sm overflow-hidden bg-light-surface flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4soJfOb4m--iUjIANp2F65a0zxAxE-E0F62FX9W21x0jw-wyA5ybDFfxUPO7ml850IDmd_sx3XDHPmH3r16WhYVWkv6lu22wgikMq9vjtAB3iX_Z6zIcAV2BstADgHTNhUff_ldro62OWQX587ENbMzZJ3vbEWUj6zXFPk1tdECqafusnuOAk23rnJfTI6u3ZX4UZhKkRUD-F5pUSPGupwK4kU9duIwM7IYdRGc27tOWElnZT" alt="Sketch Ibu Mutia" class="w-full h-full object-contain">
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <p class="font-headline text-title-md text-light-primary leading-tight">Ibu Mutia</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Materi · People &amp; Leadership</p>
+              </div>
+            </article>
+
+            <article class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+              <div class="w-20 shrink-0 aspect-[3/4] rounded-sm overflow-hidden bg-light-surface flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTALOF1h-0EqWYtVpIujobiKTf6_EEKK8gqA0rkD5w7z4J_IrSf1nwyKbrKQckR2xJtUsZLjLQwCkGh9htTamwWixRi3JrTOlvvyoq8vobT7XQvwms9wXNeHGZDVexuQuvF8AXgFkw9z7vqORrNxXZLQu1SJWrACba6PjCSVUdOI_xHFgnFW9upBcmno8THiSPnUWcbj82lNtQyBjZpyEefdQLxl3aoXwbrjS9cmSUIt3Fi1c" alt="Sketch Bpk. M. Silwan" class="w-full h-full object-contain">
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <p class="font-headline text-title-md text-light-primary leading-tight">Bpk. M. Silwan</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Materi · Trust &amp; Governance</p>
+              </div>
+            </article>
+
+            <article class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+              <div class="w-20 shrink-0 aspect-[3/4] rounded-sm overflow-hidden bg-light-surface flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQ0QwuEcgE73V08CWOgpK5dZCWk9bamTvO1A0EUsoE3nwyxraeGMUfjbqlMp-O3b5mjAL25E6Xzfe2MC9UEKo0hyphldvAa3t264rxbG1qt9rcOOmkLfiO_TlMCLIJ0rbCeEc4aqNJGIa-BSZ5I5Ww7_u2h7QhifOxXUfTtlfJy7QhwO3zQWpvrH-frkJjyyRJurx-i_C13jDOGZ59lK2q7sSotRM7fd4hzxjzXTDq8P9QWQ" alt="Sketch Febi Septianti" class="w-full h-full object-contain">
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <p class="font-headline text-title-md text-light-primary leading-tight">Febi Septianti</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Materi · Compliance Strategic Development</p>
+              </div>
+            </article>
+
+            <article class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
+              <div class="w-20 shrink-0 aspect-[3/4] rounded-sm overflow-hidden bg-light-surface flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-C7Pvd6EzVeiVrRxxuSqF5Z1Zgt2uiAxLKbmQwXboUDt_OlSobDsfy_RjQM0eGBwxDDKMHhfVDjvEVWEikGLfGwAIOEzfPCY3cWAQyduoOhHIEBjJO5jQV_TmzvycfBsbKpAOLq-J93ZW_YXT-FPe4fW-tEsiZXz0m0hoVRMV0dtqv8Vd6knvKiu1dlpPMjxJ35Uxg_D1zXIat0As1lOcQvmCbQ7cCR7XR7sqW1Qpp4VWWqHTkabD" alt="Sketch Azzumar Yusuf" class="w-full h-full object-contain">
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <p class="font-headline text-title-md text-light-primary leading-tight">Azzumar Yusuf</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Materi · Business Development</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="mt-gutter-md p-gutter-sm rounded-sm bg-light-surface-container border border-light-outline-variant">
+            <p class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+              <strong>Pembicara &amp; Panelis Lainnya:</strong> Bpk. Joko &amp; Rangga (UU Ketenagakerjaan 2026) · Indosakti Team · Integritas Team · Igooana Team · MC: Noya
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Flow CTA: Landing -> Booklet -->
+      <div class="bg-light-primary text-light-on-primary rounded-md p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-secondary-container block">LANGKAH SELANJUTNYA</span>
+          <h3 class="font-headline text-headline-md">Siap Mengisi Booklet Pribadi Ksatria 2027?</h3>
+          <p class="font-body text-body-sm">Pilih nama Anda dari Google Sheet, sesuaikan karikatur, lalu isi refleksi SINCERE &amp; Janji 2027.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" data-jump-view="schedule" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">
+            <span>Schedule &amp; Rules</span>
+          </button>
+          <button type="button" data-jump-view="booklet" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-accent-lime font-label text-label-lg">
+            <span>Buka Booklet Convention 2027</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 2: SCHEDULE, PARTICIPANT GUIDE & HOUSE RULES (1 PAGE)-->
+    <!-- ========================================================= -->
+    <section id="view-schedule" class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch" hidden>
+      <!-- Left: Event Schedule -->
+      <article class="lg:col-span-6 bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between">
+        <div>
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm mb-gutter-md">
+            <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">01 · RUNDOWN PESERTA</span>
+            <div class="inline-flex rounded-sm bg-light-surface-container p-gutter-xs gap-gutter-xs">
+              <button type="button" data-day-tab="1" class="day-tab px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">DAY 1 · 14 DES</button>
+              <button type="button" data-day-tab="2" class="day-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface font-label text-label-sm">DAY 2 · 15 DES</button>
+            </div>
+          </header>
+
+          <h2 class="font-display text-headline-lg text-light-primary leading-tight mb-gutter-md" data-design-text-token="headline-lg">EVENT SCHEDULE.</h2>
+
+          <div id="day-1-panel" class="flex flex-col gap-gutter-xs">
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">05.00 – 08.00</span>
+              <p class="col-span-9 font-headline text-body-md font-semibold text-light-on-surface">Kumpul HO Kemang &amp; Keberangkatan</p>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">08.00 – 09.15</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold text-light-on-surface">Sarapan, Pembukaan, Doa &amp; Jingle</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">MC, Bpk. Joko &amp; Noya</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-primary text-light-on-primary">
+              <span class="col-span-3 font-label text-label-sm tabular-nums">09.15 – 12.00</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold">Workshop 1 &amp; 2: Profitable Growth</p>
+                <p class="font-body text-body-sm">Bpk. Tito Kadaryanto &amp; Bpk. Miko Hendra Kusmanto</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">12.00 – 13.00</span>
+              <p class="col-span-9 font-headline text-body-md font-semibold text-light-on-surface">ISHOMA &amp; Ice Breaking</p>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">13.00 – 15.30</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold text-light-on-surface">Materi Profit, Execution &amp; Digital</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bpk. Tito, Bpk. Tri Wahyu C &amp; Ibu Auliya</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">15.35 – 16.05</span>
+              <p class="col-span-9 font-headline text-body-md font-semibold text-light-on-surface">Sholat Ashar, Coffee Break &amp; Ice Breaking</p>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">16.05 – 18.15</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold text-light-on-surface">Trust, Compliance &amp; Business Development</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bpk. M. Silwan, Febi Septianti, Azzumar Yusuf, Bpk. Tito &amp; Ibu Mutia</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-secondary-container text-light-on-secondary-container">
+              <span class="col-span-3 font-label text-label-sm tabular-nums">18.15 – 20.00</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold">Dinner, UU Ketenagakerjaan &amp; Wrap Up</p>
+                <p class="font-body text-body-sm">Bpk. Joko, Rangga &amp; Noya</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="day-2-panel" class="flex flex-col gap-gutter-xs" hidden>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">06.00 – 06.30</span>
+              <p class="col-span-9 font-headline text-body-md font-semibold text-light-on-surface">Senam Pagi</p>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">07.00 – 08.50</span>
+              <p class="col-span-9 font-headline text-body-md font-semibold text-light-on-surface">Sarapan &amp; Persiapan Check-Out</p>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-primary text-light-on-primary">
+              <span class="col-span-3 font-label text-label-sm tabular-nums">08.50 – 10.00</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold">Recall Day 1 &amp; Target Indolima 2027</p>
+                <p class="font-body text-body-sm">Noya · Bpk. Miko &amp; CBD</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">10.00 – 10.30</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold text-light-on-surface">Strategi Indolima Indosakti</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Bpk. M. Silwan &amp; Team</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">10.30 – 11.00</span>
+              <p class="col-span-9 font-headline text-body-md font-semibold text-light-on-surface">Coffee Break</p>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="col-span-3 font-label text-label-sm text-light-primary tabular-nums">11.00 – 12.00</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold text-light-on-surface">Strategi Integritas &amp; Igooana</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Integritas Team &amp; Igooana Team</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-sm items-center p-gutter-sm rounded-sm bg-light-secondary-container text-light-on-secondary-container">
+              <span class="col-span-3 font-label text-label-sm tabular-nums">12.00 – Selesai</span>
+              <div class="col-span-9">
+                <p class="font-headline text-body-md font-semibold">Target 2027, Wrap Up &amp; Makan Siang</p>
+                <p class="font-body text-body-sm">Bpk. Tito Kadaryanto &amp; Noya</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm mt-gutter-md">
+          <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">SENTUL · 14–15 DESEMBER 2026</span>
+          <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">EVENT SCHEDULE</span>
+        </footer>
+      </article>
+
+      <!-- Right: Participant Guide + House Rules stacked on 1 page -->
+      <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <!-- Participant Guide -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">02 · PARTICIPANT GUIDE</span>
+            <span id="hub-checklist-progress" class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">2 / 4 SIAP</span>
+          </header>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <div class="p-gutter-sm rounded-sm bg-light-primary text-light-on-primary flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions_bus</span>
+                <span class="font-label text-label-sm uppercase">TITIK KUMPUL</span>
+              </div>
+              <p class="font-headline text-title-md">HO Indolima Kemang</p>
+              <p class="font-body text-body-sm">05.00 – 06.00 WIB · Bus berangkat 06.00 tepat.</p>
+            </div>
+            <div class="p-gutter-sm rounded-sm bg-light-secondary-container text-light-on-secondary-container flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">checkroom</span>
+                <span class="font-label text-label-sm uppercase">DRESS CODE</span>
+              </div>
+              <p class="font-headline text-title-md">Polo Indolima &amp; Vest</p>
+              <p class="font-body text-body-sm">Day 1: Smart Casual (Polo Shirt Indolima Putih + Celana Hitam + Vest Indolima) · Day 2: Polo Shirt Indolima Hitam + Celana Bebas.</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label class="flex items-center gap-gutter-sm p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+              <input type="checkbox" checked class="hub-guide-box rounded-sm text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface">ID Card &amp; Booklet Ksatria Indolima 2027</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+              <input type="checkbox" checked class="hub-guide-box rounded-sm text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface">Pakaian Raker (2 hari) &amp; Baju Olahraga Senam</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+              <input type="checkbox" class="hub-guide-box rounded-sm text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface">Obat-obatan pribadi, tumbler &amp; perlengkapan ibadah</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+              <input type="checkbox" class="hub-guide-box rounded-sm text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface">Siapkan tas check-out Day 2 sebelum pukul 09.00 WIB</span>
+            </label>
+          </div>
+
+          <div class="p-gutter-sm rounded-sm border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <p class="font-body text-body-sm text-light-on-surface">
+              <strong>Kontak Koordinasi:</strong> Mobilisasi &amp; Acara: Noya · Logistik &amp; Kamar: Tim HR &amp; GA
+            </p>
+            <span class="material-symbols-outlined text-light-primary text-headline-md shrink-0" aria-hidden="true">support_agent</span>
+          </div>
+        </article>
+
+        <!-- House Rules -->
+        <article class="bg-light-primary-container text-light-on-primary-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between border-b border-light-on-primary-container/20 pb-gutter-xs">
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">03 · KSATRIA CODE OF CONDUCT</span>
+            <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">HOUSE RULES</span>
+          </header>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <div class="p-gutter-sm rounded-sm bg-light-surface text-light-on-surface flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-primary">01 · TEPAT WAKTU</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Hadir 10 menit sebelum sesi dimulai.</p>
+            </div>
+            <div class="p-gutter-sm rounded-sm bg-light-surface text-light-on-surface flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-primary">02 · FOKUS PENUH</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Aktifkan mode senyap pada ponsel saat sesi berlangsung.</p>
+            </div>
+            <div class="p-gutter-sm rounded-sm bg-light-surface text-light-on-surface flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-primary">03 · AKTIF &amp; TERBUKA</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Berpartisipasi aktif dalam diskusi &amp; kerja kelompok.</p>
+            </div>
+            <div class="p-gutter-sm rounded-sm bg-light-surface text-light-on-surface flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-primary">04 · SALING HARGAI</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Dengarkan pendapat rekan tanpa memotong pembicaraan.</p>
+            </div>
+            <div class="p-gutter-sm rounded-sm bg-light-surface text-light-on-surface flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-primary">05 · AMAN &amp; TERTIB</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Jaga kebersihan, keselamatan, dan ketertiban area hotel.</p>
+            </div>
+            <div class="p-gutter-sm rounded-sm bg-light-secondary-container text-light-on-secondary-container flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm">06 · JAGA INTEGRITAS</span>
+              <p class="font-body text-body-sm">Jaga kerahasiaan materi strategi &amp; target 2027.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 3: FULL BOOKLET CONVENTION 2027 (ALL 21 A5 PAGES)    -->
+    <!-- ========================================================= -->
+    <section id="view-booklet" class="max-w-5xl mx-auto flex flex-col gap-gutter-xl" hidden>
+      <!-- Participant Selector & Google Sheet Sync Panel -->
+      <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+          <div>
+            <span class="font-label text-label-sm uppercase text-light-primary block" data-design-text-token="label-sm">PERSONALISASI BOOKLET PESERTA</span>
+            <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Pilih Nama Peserta dari Google Sheet</h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <button id="btn-sync-gsheet" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">sync</span>
+              <span>Sinkronkan Google Sheet</span>
+            </button>
+            <button id="btn-toggle-paste" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_paste</span>
+              <span>Tempel Daftar Nama</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-end">
+          <div class="md:col-span-4 flex flex-col gap-gutter-xs">
+            <label for="participant-search" class="font-label text-label-sm text-light-on-surface-variant">CARI NAMA PESERTA</label>
+            <input id="participant-search" type="search" placeholder="Ketik nama peserta..." class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-sm text-light-on-surface">
+          </div>
+          <div class="md:col-span-4 flex flex-col gap-gutter-xs">
+            <label for="participant-select" class="font-label text-label-sm text-light-on-surface-variant">PILIH PESERTA</label>
+            <select id="participant-select" class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-sm text-light-on-surface"></select>
+          </div>
+          <div class="md:col-span-4 flex flex-wrap items-center gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">GENDER</span>
+              <div class="inline-flex rounded-sm bg-light-surface-container p-gutter-xs gap-gutter-xs">
+                <button type="button" data-avatar-gender="male" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">Pria</button>
+                <button type="button" data-avatar-gender="female" class="px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface font-label text-label-sm">Wanita</button>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">KACAMATA</span>
+              <div class="inline-flex rounded-sm bg-light-surface-container p-gutter-xs gap-gutter-xs">
+                <button type="button" data-avatar-glasses="false" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">Tidak</button>
+                <button type="button" data-avatar-glasses="true" class="px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface font-label text-label-sm">Ya</button>
+              </div>
+            </div>
+            <div id="hijab-control-wrap" class="flex flex-col gap-gutter-xs" hidden>
+              <span class="font-label text-label-sm text-light-on-surface-variant">HIJAB</span>
+              <div class="inline-flex rounded-sm bg-light-surface-container p-gutter-xs gap-gutter-xs">
+                <button type="button" data-avatar-hijab="false" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">Tidak</button>
+                <button type="button" data-avatar-hijab="true" class="px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface font-label text-label-sm">Ya</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="gsheet-paste-panel" class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs" hidden>
+          <p class="font-body text-body-sm text-light-on-surface-variant">
+            Salin &amp; tempel baris dari Google Sheet dengan format: <strong>Nama, Unit Bisnis, Gender (Pria/Wanita), Kacamata (Ya/Tidak), Hijab (Ya/Tidak)</strong>
+          </p>
+          <textarea id="gsheet-paste-input" rows="4" class="w-full rounded-sm border border-light-outline-variant bg-light-surface p-gutter-sm font-body text-body-sm text-light-on-surface" placeholder="Raka Pratama, Indonesia5 Communications, Pria, Tidak, Tidak
+Siti Rahma, Indolima Perkasa, Wanita, Ya, Ya"></textarea>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span id="gsheet-status" class="font-label text-label-sm text-light-primary"></span>
+            <button id="btn-apply-paste" type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Terapkan Daftar Peserta</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPREAD 1: PAGE 01 (COVER) & PAGE 02 (THE OPENING STATEMENT) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant flex flex-col justify-between overflow-hidden">
+          <div class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md flex items-center justify-between">
+            <span class="font-label text-label-sm uppercase">THE INDOLIMA GROUP</span>
+            <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">CONVENTION 2027</span>
+          </div>
+          <div class="relative flex-1 bg-light-surface-container-high overflow-hidden flex flex-col justify-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPJQasbRqiSGURvyfZTwaj_ZsTCbvFfINMPAkwCWJcSxXXJdtqjhEEFuvE82rcXvP7cWb9kAJXZMg9vUw3BvNuC4Yv-tW9X5Mr4tX6vqhrFVuAvJinCYWoM7UlpavKtrpgX9VL8Dwf6-UObkhyMu7mbxIpu_zeh5q1ZbdWFTOlG3bPeUpwNKgAtdqM8r7DA_WbfQYF_tK1fSToytLuf_Qpm-w6HJ62mwUUEQOEwIDGl7Ql87t2Swq9bohEnPkSUQ" alt="Cover Convention Indolima" class="w-full flex-1 object-cover grayscale contrast-125">
+            <div class="bg-light-primary-container text-light-on-primary-container p-gutter-lg">
+              <h2 class="font-display text-display-lg-mobile leading-none mb-gutter-xs">KSATRIA<br>IDENTITY</h2>
+              <p class="font-body text-body-sm">WHO WE ARE. HOW WE WORK. A personal field guide to the identity of a Ksatria Indolima.</p>
+            </div>
+          </div>
+          <footer class="bg-light-secondary-container text-light-on-secondary-container px-gutter-lg py-gutter-sm flex items-center justify-between">
+            <span class="font-label text-label-sm uppercase">SENTUL · 14–15 DECEMBER 2026</span>
+            <span class="font-label text-label-sm">01</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant">THE OPENING STATEMENT</span>
+            <span class="font-label text-label-sm text-light-primary">02</span>
+          </header>
+          <div class="grid grid-cols-12 gap-gutter-md my-gutter-md flex-1 items-center">
+            <div class="col-span-5 bg-light-secondary-container p-gutter-sm rounded-sm flex flex-col gap-gutter-sm h-full justify-between">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSLD6MT-CaOuOMVCX7WTIG7Se_8UdNKRHWZ2KhQU3ZnJgI8t9SeoLVuRYkHnGSnvyssb9gkI2tfmyk_TeiVjorjOI-s3aP5ePr3KDmF1GxFKpwE7U0FXxgHy28Jw-tBPWa72MYIjQ8jMpzDYNMSq7TKkeCSTyqbBBjfnWj3E05Da28-m1akObQrmhKMAIGH9zvTyj07HLLMsSAiCb9RWUjLPpYDnaYlNVVyXnSbCHVqUWIyltL0e2P1htSrezoUJ-5vODgJwKJ" alt="Potret Kepemimpinan" class="w-full h-56 object-cover grayscale contrast-125 rounded-sm">
+              <div class="text-light-on-secondary-container">
+                <p class="font-headline text-title-md">Growth Beyond Expectation</p>
+                <p class="font-body text-body-sm">One Company. Five Business Lines.</p>
+              </div>
+            </div>
+            <div class="col-span-7 flex flex-col gap-gutter-md">
+              <h2 class="font-display text-headline-lg text-light-primary leading-tight">WHO WE ARE.<br>HOW WE WORK.</h2>
+              <p class="font-body text-body-md text-light-on-surface">Identitas bukan sekadar nama yang kita bawa. Identitas terlihat dari cara kita mengambil keputusan, memperlakukan orang lain, dan menuntaskan pekerjaan.</p>
+              <div class="bg-light-primary text-light-on-primary p-gutter-md rounded-sm">
+                <p class="font-headline text-title-md">KSATRIA BY IDENTITY.<br>SINCERE BY ACTION.</p>
+              </div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">KSATRIA IDENTITY / 2027</span>
+            <span class="font-label text-label-sm text-light-primary">THE MANIFESTO · 02</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SPREAD 2: PAGE 03 (CARICATURE PERSONALIZATION) & PAGE 04 (FROM IDENTITY TO ACTION) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">01 / WHO WE ARE · PERSONALISASI KARIKATUR</span>
+            <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">03</span>
+          </header>
+
+          <div class="grid grid-cols-12 gap-gutter-md my-gutter-sm items-stretch">
+            <div class="col-span-5 bg-light-primary-container text-light-on-primary-container p-gutter-sm rounded-sm flex flex-col justify-between gap-gutter-sm">
+              <div class="relative rounded-sm overflow-hidden bg-light-surface aspect-[3/4] flex items-center justify-center">
+                <img id="caricature-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrAxeJ_ydTfuPtI6SRYEaY_MOhwFfHfA_eeEz6eTtMWINygHrxVjNsnyyFVRWmEKdopL3EBZn8ohcpjBNG0DDI5wvQOzxe4jeaHL7pJXlhh9KrtxdM6CifaXG2Cqo5j8lr9mJF-Svr5nmd_XfhDsYmyWs33P7R6oSasJM_SlEqD2jr8IYL94Rymr7jJj5w26YD4bG_OEvGZBMiEEONWS7isqru5cnOTZTq55-HTpp-BSKjQBQxlJm2CDcXEXVllwXw8LFpkH" alt="Karikatur Personal Ksatria" class="w-full h-full object-contain">
+              </div>
+              <label for="upload-caricature" class="cursor-pointer inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-accent-lime font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">add_a_photo</span>
+                <span>Unggah Foto Khusus</span>
+              </label>
+              <input id="upload-caricature" type="file" accept="image/*" class="hidden">
+            </div>
+
+            <div class="col-span-7 flex flex-col justify-between gap-gutter-sm">
+              <h2 class="font-display text-headline-lg text-light-primary leading-tight">WE ARE KSATRIA.</h2>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant block">NAMA KSATRIA</span>
+                  <p id="page3-name" class="font-headline text-title-md text-light-on-surface editable-field" contenteditable="true">Raka Pratama</p>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant block">BUSINESS LINE</span>
+                  <p id="page3-unit" class="font-body text-body-sm text-light-on-surface editable-field" contenteditable="true">Indonesia5 Communications</p>
+                </div>
+                <div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant block">MANTRA 2027</span>
+                  <p id="page3-mantra" class="font-body text-body-sm text-light-on-surface editable-field" contenteditable="true">&#34;Eksekusi cepat, kualitas presisi.&#34;</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary">01 · BERANI</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Menghadapi tantangan.</p>
+            </div>
+            <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary">02 · BERINTEGRITAS</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Memilih yang benar.</p>
+            </div>
+            <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary">03 · PROFESIONAL</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Jaga kualitas &amp; trust.</p>
+            </div>
+            <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary">04 · KOLABORATIF</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Menguatkan bersama.</p>
+            </div>
+            <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary">05 · BERDAMPAK</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Kontribusi bermakna.</p>
+            </div>
+            <div class="bg-light-secondary-container text-light-on-secondary-container p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm">06 · BERTUMBUH</span>
+              <p class="font-body text-body-sm">Terbuka belajar.</p>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">KSATRIA IDENTITY / 2027</span>
+            <span class="font-label text-label-sm text-light-primary">IDENTITY · 03</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant flex flex-col justify-between overflow-hidden">
+          <div class="p-gutter-lg pb-gutter-sm flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">02 / FROM IDENTITY TO ACTION</span>
+              <span class="font-label text-label-sm text-light-primary">04</span>
+            </header>
+            <h2 class="font-display text-headline-lg text-light-primary leading-tight">FROM IDENTITY<br>TO ACTION.</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Identitas menjelaskan siapa kita. SINCERE menerjemahkannya menjadi cara kita bekerja sehari-hari.</p>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary">01 · THINK</span>
+                <p class="font-body text-body-sm">Pahami tujuan, risiko, dan siapa yang terdampak.</p>
+              </div>
+              <div class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary">02 · CHOOSE</span>
+                <p class="font-body text-body-sm">Gunakan nilai SINCERE sebagai kompas keputusan.</p>
+              </div>
+              <div class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary">03 · ACT</span>
+                <p class="font-body text-body-sm">Wujudkan nilai melalui perilaku dan hasil kerja.</p>
+              </div>
+              <div class="p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary">04 · REFLECT</span>
+                <p class="font-body text-body-sm">Belajar dari hasil dan terus perbaiki cara kerja.</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative flex-1 bg-light-secondary-container overflow-hidden flex flex-col justify-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDeY7vcYH9dGT1XE6x0M68IkXwHwWNyLT7osufbfI9DyGjNrFnQ_qaJdQ0GzPMj03IcepDvGgapERASIp7ZUU1asKzh5U1mCfsp09M-SK_dbBeb8g3iB2iP0Ird1SqThLqClwsWKg2ij5V_JgF66haud9AK7zI77lMKNY9vJFTWrVphBpVKXaBpNzs6bbwBoj6ZX-KxO2K-DBa8-dVimJRMEVmAGgzGnkKohQCvLc5zKo5ylVACBi7bjQ6VMA" alt="Kolaborasi Tim" class="w-full flex-1 object-cover grayscale mix-blend-multiply opacity-85">
+            <div class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm flex items-center justify-between">
+              <span class="font-display text-headline-md tracking-tight">OUR CULTURE IN MOTION</span>
+              <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">THE BRIDGE · 04</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- SPREAD 3: PAGE 05 (TRUE COLOURS) & PAGE 06 (MY COLOUR IDENTITY) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant">03 / DISCOVER YOUR WORKING STYLE</span>
+            <span class="font-label text-label-sm text-light-primary">05</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">TRUE COLOURS.</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Setiap Ksatria punya cara alami berbeda dalam berpikir, berkomunikasi, dan bergerak. True Colours adalah spektrum, bukan kotak.</p>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="rounded-sm bg-tc-orange text-light-on-primary p-gutter-md">
+                <span class="font-label text-label-sm uppercase block">ORANGE · ACTION-ORIENTED</span>
+                <p class="font-body text-body-sm">Enerjik, spontan, adaptif. Menyukai aksi, variasi, dan tantangan.</p>
+              </div>
+              <div class="rounded-sm bg-tc-gold text-light-on-primary p-gutter-md">
+                <span class="font-label text-label-sm uppercase block">GOLD · ORGANIZED</span>
+                <p class="font-body text-body-sm">Terstruktur, andal, bertanggung jawab. Menjaga konsistensi.</p>
+              </div>
+              <div class="rounded-sm bg-tc-green text-light-on-primary p-gutter-md">
+                <span class="font-label text-label-sm uppercase block">GREEN · ANALYTICAL</span>
+                <p class="font-body text-body-sm">Logis, kritis, inovatif. Mencari data dan pemecahan masalah.</p>
+              </div>
+              <div class="rounded-sm bg-tc-blue text-light-on-primary p-gutter-md">
+                <span class="font-label text-label-sm uppercase block">BLUE · RELATIONSHIP</span>
+                <p class="font-body text-body-sm">Peduli, hangat, kolaboratif. Membangun koneksi dan harmoni.</p>
+              </div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">TRUE COLOURS IS A SPECTRUM, NOT A BOX</span>
+            <span class="font-label text-label-sm text-light-primary">05</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">03 / MAKE IT PERSONAL</span>
+            <span class="font-label text-label-sm text-light-primary">06</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">MY COLOUR IDENTITY.</h2>
+            <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm"><span class="font-label text-label-sm text-tc-orange w-16">ORANGE</span><input type="range" min="1" max="20" value="16" data-hub-slider="orange" class="flex-1"><span id="hub-score-orange" class="font-label text-label-sm w-6 text-right">16</span></div>
+              <div class="flex items-center gap-gutter-sm"><span class="font-label text-label-sm text-tc-gold w-16">GOLD</span><input type="range" min="1" max="20" value="12" data-hub-slider="gold" class="flex-1"><span id="hub-score-gold" class="font-label text-label-sm w-6 text-right">12</span></div>
+              <div class="flex items-center gap-gutter-sm"><span class="font-label text-label-sm text-tc-green w-16">GREEN</span><input type="range" min="1" max="20" value="14" data-hub-slider="green" class="flex-1"><span id="hub-score-green" class="font-label text-label-sm w-6 text-right">14</span></div>
+              <div class="flex items-center gap-gutter-sm"><span class="font-label text-label-sm text-tc-blue w-16">BLUE</span><input type="range" min="1" max="20" value="18" data-hub-slider="blue" class="flex-1"><span id="hub-score-blue" class="font-label text-label-sm w-6 text-right">18</span></div>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-primary text-light-on-primary p-gutter-sm rounded-sm">
+                <span class="font-label text-label-sm uppercase block">MY LEADING COLOUR</span>
+                <p id="hub-leading-colour" class="font-headline text-title-md editable-field" contenteditable="true">BLUE</p>
+              </div>
+              <div class="bg-light-secondary-container text-light-on-secondary-container p-gutter-sm rounded-sm">
+                <span class="font-label text-label-sm uppercase block">SUPPORTING COLOUR</span>
+                <p id="hub-supporting-colour" class="font-headline text-title-md editable-field" contenteditable="true">ORANGE</p>
+              </div>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary uppercase block">MY SIGNATURE CONTRIBUTION</span>
+              <p id="page6-contribution" class="font-body text-body-sm editable-field" contenteditable="true">Menjembatani komunikasi lintas divisi dan menjaga energi tim.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary uppercase block">MY GROWTH EDGE</span>
+              <p id="page6-growth" class="font-body text-body-sm editable-field" contenteditable="true">Lebih tegas dalam penjadwalan detail dan prioritas data.</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">MY COLOUR IS A STRENGTH</span>
+            <span class="font-label text-label-sm text-light-primary">06</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SPREAD 4: PAGE 07 (MEET SINCERE) & PAGE 08 (FIELD NOTE 01: SAFETY) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-primary-container text-light-on-primary-container p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-on-primary-container/20 pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase">04 / OUR WAY OF WORKING</span>
+            <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">07</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-center">
+            <h2 class="font-display text-headline-lg mb-gutter-xs">MEET SINCERE.</h2>
+            <div class="p-gutter-xs rounded-sm bg-light-primary flex justify-between"><span class="font-headline text-title-md">S · SAFETY</span><span class="font-body text-body-sm">Work Safe, Everyone Safe</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-primary flex justify-between"><span class="font-headline text-title-md">I · INTEGRITY</span><span class="font-body text-body-sm">Do The Right Thing</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-primary flex justify-between"><span class="font-headline text-title-md">N · NIMBLENESS</span><span class="font-body text-body-sm">Be Adaptive &amp; Responsive</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-primary flex justify-between"><span class="font-headline text-title-md">C · COMMITMENT</span><span class="font-body text-body-sm">Keep The Promise</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-primary flex justify-between"><span class="font-headline text-title-md">E · EXCELLENCE</span><span class="font-body text-body-sm">Deliver The Best</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-primary flex justify-between"><span class="font-headline text-title-md">R · RESPECT</span><span class="font-body text-body-sm">Value People &amp; Diversity</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container flex justify-between"><span class="font-headline text-title-md">E · EMPATHY</span><span class="font-body text-body-sm">Care, Listen, Understand</span></div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-on-primary-container/20 pt-gutter-sm">
+            <span class="font-label text-label-sm">KSATRIA IDENTITY / 2027</span>
+            <span class="font-label text-label-sm">SINCERE · 07</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">05 / SINCERE FIELD NOTE 01</span>
+            <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">08</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-xs flex-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjHaNgiw7iUshrYVNY1SEpEvxbNdGy4arsG40bNa5mZ0kU-Ce9z-7U6RLJfhVWx2py65b6ifadItYhaU0Y6zOb_nS1J4gzmIm7EIIoKTdl_4mTlVar3tNvlJXSaimtioNHoelCWuK-tApb7dRfQ_SYHS-jwMg7-d3I_AJhUdkcjGpE7YsZrlP6BJbV82CTvuu-PL4EYWjgGzQO2WNH8vnmgMM79MPJoEBu6KZevCFR42VNsOD_d08hPJrAd0b_vqDTGodU" alt="Field Note Safety" class="w-full h-24 object-cover grayscale contrast-125 rounded-sm">
+            <h2 class="font-display text-headline-md text-light-primary">S · SAFETY — WORK SAFE, EVERYONE SAFE</h2>
+            <div class="grid grid-cols-2 gap-gutter-xs">
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">01 · THE MOMENT</span>
+                <p class="font-body text-body-sm">Saat persiapan aktivasi, kabel melintang di jalur berjalan berpotensi membuat orang tersandung.</p>
+              </div>
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">02 · THE CHOICE</span>
+                <p class="font-body text-body-sm">Menganggapnya hal kecil karena acara segera mulai, atau menghentikan sejenak &amp; mengamankan area.</p>
+              </div>
+            </div>
+            <div class="bg-light-secondary-container text-light-on-secondary-container p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm block">THE KSATRIA WAY &amp; EVERYDAY BEHAVIORS</span>
+              <p class="font-body text-body-sm">Tidak menormalisasi risiko. Cek area &amp; peralatan, speak up saat kondisi tidak aman.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary block">MY CHALLENGE</span>
+              <p class="font-body text-body-sm">Risiko apa di lingkungan kerjamu yang perlu ditindaklanjuti hari ini?</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">SAFETY</span>
+            <span class="font-label text-label-sm text-light-primary">08</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SPREAD 5: PAGE 09 (FIELD NOTE 02: INTEGRITY) & PAGE 10 (FIELD NOTE 03: NIMBLENESS) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">05 / SINCERE FIELD NOTE 02</span>
+            <span class="font-label text-label-sm text-light-primary">09</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">I · INTEGRITY</h2>
+            <p class="font-label text-label-sm text-light-secondary uppercase">DO THE RIGHT THING</p>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">01 · THE MOMENT</span>
+                <p class="font-body text-body-sm">Kamu menemukan ketidaksesuaian data laporan sebelum dikirim ke klien atau atasan.</p>
+              </div>
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">02 · THE CHOICE</span>
+                <p class="font-body text-body-sm">Membiarkan angka terlihat sesuai target, atau menyampaikan fakta beserta rencana perbaikan.</p>
+              </div>
+            </div>
+            <div class="bg-light-primary text-light-on-primary p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm block">THE KSATRIA WAY</span>
+              <p class="font-body text-body-sm">Memilih transparansi: tidak memanipulasi data, berani mengakui kesalahan, dan menjaga kerahasiaan.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary block">MY CHALLENGE</span>
+              <p class="font-body text-body-sm">Dalam situasi apa kamu perlu lebih berani memilih hal yang benar?</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">INTEGRITY</span>
+            <span class="font-label text-label-sm text-light-primary">09</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">05 / SINCERE FIELD NOTE 03</span>
+            <span class="font-label text-label-sm text-light-primary">10</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">N · NIMBLENESS</h2>
+            <p class="font-label text-label-sm text-light-secondary uppercase">BE ADAPTIVE AND RESPONSIVE</p>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">01 · THE MOMENT</span>
+                <p class="font-body text-body-sm">Klien mengubah kebutuhan menjelang pelaksanaan saat tim sudah menjalankan rencana awal.</p>
+              </div>
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">02 · THE CHOICE</span>
+                <p class="font-body text-body-sm">Bertahan pada rencana lama, atau menyelaraskan ulang prioritas dan bergerak bersama tim.</p>
+              </div>
+            </div>
+            <div class="bg-light-secondary-container text-light-on-secondary-container p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm block">THE KSATRIA WAY</span>
+              <p class="font-body text-body-sm">Tetap tenang, cepat memahami perubahan, mencari alternatif solusi, dan menyelaraskan tim terkait.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary block">MY CHALLENGE</span>
+              <p class="font-body text-body-sm">Perubahan apa yang perlu kamu respons lebih cepat dan lebih baik?</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">NIMBLENESS</span>
+            <span class="font-label text-label-sm text-light-primary">10</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SPREAD 6: PAGE 11 (FIELD NOTE 04: COMMITMENT) & PAGE 12 (FIELD NOTE 05: EXCELLENCE) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">05 / SINCERE FIELD NOTE 04</span>
+            <span class="font-label text-label-sm text-light-primary">11</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">C · COMMITMENT</h2>
+            <p class="font-label text-label-sm text-light-secondary uppercase">KEEP THE PROMISE</p>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">01 · THE MOMENT</span>
+                <p class="font-body text-body-sm">Kamu menyadari deliverable berisiko terlambat karena kendala yang belum terselesaikan.</p>
+              </div>
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">02 · THE CHOICE</span>
+                <p class="font-body text-body-sm">Menunggu sampai tenggat terlewati, atau memberi kabar lebih awal &amp; menyusun solusi.</p>
+              </div>
+            </div>
+            <div class="bg-light-primary text-light-on-primary p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm block">THE KSATRIA WAY</span>
+              <p class="font-body text-body-sm">Tidak menghilang saat ada masalah. Mengomunikasikan risiko lebih awal &amp; follow through sampai tuntas.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary block">MY CHALLENGE</span>
+              <p class="font-body text-body-sm">Janji kerja apa yang perlu kamu pastikan terpenuhi?</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">COMMITMENT</span>
+            <span class="font-label text-label-sm text-light-primary">11</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">05 / SINCERE FIELD NOTE 05</span>
+            <span class="font-label text-label-sm text-light-primary">12</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">E · EXCELLENCE</h2>
+            <p class="font-label text-label-sm text-light-secondary uppercase">DELIVER THE BEST</p>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">01 · THE MOMENT</span>
+                <p class="font-body text-body-sm">Hasil pekerjaan hampir selesai. Ada detail belum diperiksa, tetapi tenggat sudah dekat.</p>
+              </div>
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">02 · THE CHOICE</span>
+                <p class="font-body text-body-sm">Mengirim apa adanya, atau melakukan pengecekan prioritas agar hasil memenuhi standar.</p>
+              </div>
+            </div>
+            <div class="bg-light-secondary-container text-light-on-secondary-container p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm block">THE KSATRIA WAY</span>
+              <p class="font-body text-body-sm">Memeriksa akurasi &amp; detail penting, belajar dari feedback, dan terus mencari perbaikan proses.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary block">MY CHALLENGE</span>
+              <p class="font-body text-body-sm">Satu hal apa yang bisa kamu tingkatkan agar hasil kerjamu lebih baik?</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">EXCELLENCE</span>
+            <span class="font-label text-label-sm text-light-primary">12</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SPREAD 7: PAGE 13 (FIELD NOTE 06: RESPECT) & PAGE 14 (FIELD NOTE 07: EMPATHY) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">05 / SINCERE FIELD NOTE 06</span>
+            <span class="font-label text-label-sm text-light-primary">13</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">R · RESPECT</h2>
+            <p class="font-label text-label-sm text-light-secondary uppercase">VALUE PEOPLE AND DIVERSITY</p>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">01 · THE MOMENT</span>
+                <p class="font-body text-body-sm">Dalam diskusi tim, rekan menyampaikan ide yang tidak sejalan dengan pendapat mayoritas.</p>
+              </div>
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">02 · THE CHOICE</span>
+                <p class="font-body text-body-sm">Memotong atau mengabaikan idenya, atau mendengarkan &amp; menilai masukan secara profesional.</p>
+              </div>
+            </div>
+            <div class="bg-light-primary text-light-on-primary p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm block">THE KSATRIA WAY</span>
+              <p class="font-body text-body-sm">Menghargai orang tanpa memandang jabatan. Berbeda pendapat tanpa merendahkan, berkomunikasi inklusif.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary block">MY CHALLENGE</span>
+              <p class="font-body text-body-sm">Siapa yang perlu lebih kamu dengarkan atau hargai kontribusinya?</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">RESPECT</span>
+            <span class="font-label text-label-sm text-light-primary">13</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">05 / SINCERE FIELD NOTE 07</span>
+            <span class="font-label text-label-sm text-light-primary">14</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">E · EMPATHY</h2>
+            <p class="font-label text-label-sm text-light-secondary uppercase">CARE, LISTEN, AND UNDERSTAND</p>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">01 · THE MOMENT</span>
+                <p class="font-body text-body-sm">Seorang rekan terlihat kewalahan dan hasil kerjanya mulai terdampak oleh situasinya.</p>
+              </div>
+              <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-primary block">02 · THE CHOICE</span>
+                <p class="font-body text-body-sm">Langsung menghakimi hasilnya, atau membuka percakapan untuk memahami hambatannya.</p>
+              </div>
+            </div>
+            <div class="bg-light-secondary-container text-light-on-secondary-container p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm block">THE KSATRIA WAY</span>
+              <p class="font-body text-body-sm">Hadir dengan kepedulian. Bertanya sebelum berasumsi, mendengarkan tanpa menghakimi, beri dukungan tepat.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded-sm p-gutter-sm">
+              <span class="font-label text-label-sm text-light-primary block">MY CHALLENGE</span>
+              <p class="font-body text-body-sm">Kapan terakhir kali kamu benar-benar mendengarkan untuk memahami?</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">EMPATHY</span>
+            <span class="font-label text-label-sm text-light-primary">14</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SPREAD 8: PAGE 15 (MY COLOUR. OUR SINCERE.) & PAGE 16 (ACHIEVEMENT PASSPORT) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">06 / MAKE COLOUR WORK</span>
+            <span class="font-label text-label-sm text-light-primary">15</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">MY COLOUR. OUR SINCERE.</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">True Colours membantu memahami preferensi personal. SINCERE tetap menjadi komitmen bersama seluruh Ksatria.</p>
+            <div class="p-gutter-xs rounded-sm bg-tc-orange text-light-on-primary">
+              <span class="font-label text-label-sm">ORANGE</span>
+              <p class="font-body text-body-sm">Gunakan energimu untuk merespons &amp; bergerak; tetap jaga Safety dan Commitment.</p>
+            </div>
+            <div class="p-gutter-xs rounded-sm bg-tc-gold text-light-on-primary">
+              <span class="font-label text-label-sm">GOLD</span>
+              <p class="font-body text-body-sm">Gunakan kekuatan struktur &amp; tindak lanjut; tetap terbuka pada Nimbleness dan ide baru.</p>
+            </div>
+            <div class="p-gutter-xs rounded-sm bg-tc-green text-light-on-primary">
+              <span class="font-label text-label-sm">GREEN</span>
+              <p class="font-body text-body-sm">Gunakan analisismu untuk memperbaiki keputusan; komunikasikan dengan Respect &amp; Empathy.</p>
+            </div>
+            <div class="p-gutter-xs rounded-sm bg-tc-blue text-light-on-primary">
+              <span class="font-label text-label-sm">BLUE</span>
+              <p class="font-body text-body-sm">Gunakan kekuatan relasi untuk menghubungkan orang; tetap tegaskan Integrity dan Excellence.</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">COLOUR × SINCERE</span>
+            <span class="font-label text-label-sm text-light-primary">15</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">07 / COLLECT YOUR VALUES</span>
+            <span id="hub-passport-count" class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">2 / 7 STAMP</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary mb-gutter-xs">ACHIEVEMENT PASSPORT.</h2>
+            <button type="button" class="hub-stamp stamped p-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container border border-light-primary flex justify-between"><span class="font-headline text-body-md font-semibold">S · SAFETY</span><span class="hub-stamp-status font-label text-label-sm">TERCAPAI ✓</span></button>
+            <button type="button" class="hub-stamp stamped p-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container border border-light-primary flex justify-between"><span class="font-headline text-body-md font-semibold">I · INTEGRITY</span><span class="hub-stamp-status font-label text-label-sm">TERCAPAI ✓</span></button>
+            <button type="button" class="hub-stamp p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant flex justify-between"><span class="font-headline text-body-md font-semibold">N · NIMBLENESS</span><span class="hub-stamp-status font-label text-label-sm text-light-outline">TANDAI STAMP</span></button>
+            <button type="button" class="hub-stamp p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant flex justify-between"><span class="font-headline text-body-md font-semibold">C · COMMITMENT</span><span class="hub-stamp-status font-label text-label-sm text-light-outline">TANDAI STAMP</span></button>
+            <button type="button" class="hub-stamp p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant flex justify-between"><span class="font-headline text-body-md font-semibold">E · EXCELLENCE</span><span class="hub-stamp-status font-label text-label-sm text-light-outline">TANDAI STAMP</span></button>
+            <button type="button" class="hub-stamp p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant flex justify-between"><span class="font-headline text-body-md font-semibold">R · RESPECT</span><span class="hub-stamp-status font-label text-label-sm text-light-outline">TANDAI STAMP</span></button>
+            <button type="button" class="hub-stamp p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant flex justify-between"><span class="font-headline text-body-md font-semibold">E · EMPATHY</span><span class="hub-stamp-status font-label text-label-sm text-light-outline">TANDAI STAMP</span></button>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">KSATRIA PASSPORT / 2027</span>
+            <span class="font-label text-label-sm text-light-primary">16</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SPREAD 9: PAGE 17 & PAGE 18 (INTERACTIVE MISSION: WHAT WOULD A KSATRIA DO?) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">08 / INTERACTIVE MISSION</span>
+            <span class="font-label text-label-sm text-light-primary">17</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">WHAT WOULD A KSATRIA DO?</h2>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary block">SAFETY · Kabel melintang di jalur acara</span>
+              <div class="grid grid-cols-2 gap-gutter-xs mt-gutter-xs">
+                <button type="button" data-hq="0" data-ok="false" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">A. Biarkan saja</button>
+                <button type="button" data-hq="0" data-ok="true" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">B. Amankan area &amp; info tim</button>
+              </div>
+            </div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary block">INTEGRITY · Data laporan tidak sesuai aktual</span>
+              <div class="grid grid-cols-2 gap-gutter-xs mt-gutter-xs">
+                <button type="button" data-hq="1" data-ok="false" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">A. Ubah data sesuai target</button>
+                <button type="button" data-hq="1" data-ok="true" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">B. Sampaikan fakta &amp; solusi</button>
+              </div>
+            </div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary block">NIMBLENESS · Prioritas klien berubah</span>
+              <div class="grid grid-cols-2 gap-gutter-xs mt-gutter-xs">
+                <button type="button" data-hq="2" data-ok="false" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">A. Tetap rencana lama</button>
+                <button type="button" data-hq="2" data-ok="true" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">B. Selaraskan ulang eksekusi</button>
+              </div>
+            </div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary block">COMMITMENT · Target berisiko terlambat</span>
+              <div class="grid grid-cols-2 gap-gutter-xs mt-gutter-xs">
+                <button type="button" data-hq="3" data-ok="false" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">A. Tunggu tenggat lewat</button>
+                <button type="button" data-hq="3" data-ok="true" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">B. Kabari awal &amp; cari solusi</button>
+              </div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">MISSION PART 1</span>
+            <span class="font-label text-label-sm text-light-primary">17</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">08 / INTERACTIVE MISSION</span>
+            <span id="hub-quiz-score" class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">SKOR: 0 / 7</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">WHAT WOULD A KSATRIA DO?</h2>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary block">EXCELLENCE · Hasil belum dicek ulang</span>
+              <div class="grid grid-cols-2 gap-gutter-xs mt-gutter-xs">
+                <button type="button" data-hq="4" data-ok="false" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">A. Langsung kirim</button>
+                <button type="button" data-hq="4" data-ok="true" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">B. Cek detail penting dulu</button>
+              </div>
+            </div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary block">RESPECT · Rekan berpendapat berbeda</span>
+              <div class="grid grid-cols-2 gap-gutter-xs mt-gutter-xs">
+                <button type="button" data-hq="5" data-ok="false" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">A. Potong &amp; abaikan</button>
+                <button type="button" data-hq="5" data-ok="true" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">B. Dengarkan profesional</button>
+              </div>
+            </div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-primary block">EMPATHY · Rekan terlihat kewalahan</span>
+              <div class="grid grid-cols-2 gap-gutter-xs mt-gutter-xs">
+                <button type="button" data-hq="6" data-ok="false" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">A. Langsung salahkan</button>
+                <button type="button" data-hq="6" data-ok="true" class="hq-opt text-left p-gutter-xs rounded-sm border border-light-outline-variant bg-light-surface font-body text-body-sm">B. Tanya &amp; pahami hambatannya</button>
+              </div>
+            </div>
+            <div class="bg-light-primary text-light-on-primary p-gutter-sm rounded-sm">
+              <span class="font-label text-label-sm block">TEAM REFLECTION</span>
+              <p class="font-body text-body-sm">Apa alasan di balik pilihanmu? Siapa yang terdampak? Apa tindakan paling tepat sebagai Ksatria?</p>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">MISSION PART 2</span>
+            <span class="font-label text-label-sm text-light-primary">18</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SPREAD 10: PAGE 19 (MY SINCERE CHECK-IN) & PAGE 20 (MY 2027 PROMISE) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">09 / PERSONAL REFLECTION</span>
+            <span class="font-label text-label-sm text-light-primary">19</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-xs flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">MY SINCERE CHECK-IN.</h2>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant"><span class="font-label text-label-sm text-light-primary">SAFETY:</span> <span id="checkin-safety" class="font-body text-body-sm editable-field" contenteditable="true">Risiko kerja yang perlu diperhatikan...</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant"><span class="font-label text-label-sm text-light-primary">INTEGRITY:</span> <span id="checkin-integrity" class="font-body text-body-sm editable-field" contenteditable="true">Hal yang perlu dijaga konsistensinya...</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant"><span class="font-label text-label-sm text-light-primary">NIMBLENESS:</span> <span id="checkin-nimbleness" class="font-body text-body-sm editable-field" contenteditable="true">Perubahan yang perlu direspons lebih baik...</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant"><span class="font-label text-label-sm text-light-primary">COMMITMENT:</span> <span id="checkin-commitment" class="font-body text-body-sm editable-field" contenteditable="true">Komitmen yang perlu dituntaskan...</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant"><span class="font-label text-label-sm text-light-primary">EXCELLENCE:</span> <span id="checkin-excellence" class="font-body text-body-sm editable-field" contenteditable="true">Kualitas kerja yang ingin ditingkatkan...</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant"><span class="font-label text-label-sm text-light-primary">RESPECT:</span> <span id="checkin-respect" class="font-body text-body-sm editable-field" contenteditable="true">Perspektif yang perlu lebih dihargai...</span></div>
+            <div class="p-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant"><span class="font-label text-label-sm text-light-primary">EMPATHY:</span> <span id="checkin-empathy" class="font-body text-body-sm editable-field" contenteditable="true">Siapa yang perlu didengarkan lebih baik...</span></div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">REFLECT HONESTLY. GROW INTENTIONALLY.</span>
+            <span class="font-label text-label-sm text-light-primary">19</span>
+          </footer>
+        </article>
+
+        <article class="a5-sheet bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary">10 / MAKE IT PERSONAL</span>
+            <span class="font-label text-label-sm text-light-primary">20</span>
+          </header>
+          <div class="my-gutter-sm flex flex-col gap-gutter-sm flex-1 justify-center">
+            <h2 class="font-display text-headline-lg text-light-primary">MY 2027 PROMISE.</h2>
+            <div class="bg-light-secondary-container text-light-on-secondary-container p-gutter-md rounded-sm">
+              <span class="font-label text-label-sm uppercase block mb-gutter-xs">I WILL BE A KSATRIA WHO…</span>
+              <p id="promise-statement" class="font-body text-body-sm editable-field" contenteditable="true">Saya akan membawa identitas Ksatria Indolima melalui cara kerja yang SINCERE—dalam keputusan, kolaborasi, dan kontribusi setiap hari.</p>
+            </div>
+            <div id="promise-action-1" class="p-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-low font-body text-body-sm editable-field" contenteditable="true">1. Melakukan pre-check keselamatan sebelum aktivitas dimulai.</div>
+            <div id="promise-action-2" class="p-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-low font-body text-body-sm editable-field" contenteditable="true">2. Menyampaikan risiko proyek lebih awal kepada tim.</div>
+            <div id="promise-action-3" class="p-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-low font-body text-body-sm editable-field" contenteditable="true">3. Mendengarkan perspektif rekan lintas unit bisnis.</div>
+            <div class="grid grid-cols-3 gap-gutter-xs border-t border-light-outline-variant pt-gutter-sm">
+              <div><span class="font-label text-label-sm text-light-on-surface-variant block">BUDDY</span><p id="promise-buddy" class="font-body text-body-sm editable-field" contenteditable="true">Dina Kusuma</p></div>
+              <div><span class="font-label text-label-sm text-light-on-surface-variant block">CHECK-IN</span><p id="promise-date" class="font-body text-body-sm editable-field" contenteditable="true">15 Mar 2027</p></div>
+              <div><span class="font-label text-label-sm text-light-on-surface-variant block">SIGN</span><p class="font-body text-body-sm editable-field" contenteditable="true">________</p></div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-sm">
+            <span class="font-label text-label-sm text-light-outline">MY PROMISE / 2027</span>
+            <span class="font-label text-label-sm text-light-primary">20</span>
+          </footer>
+        </article>
+      </div>
+
+      <!-- PAGE 21: BACK COVER -->
+      <div class="flex justify-center">
+        <article class="a5-sheet w-full max-w-md bg-light-primary text-light-on-primary p-gutter-xl flex flex-col justify-between">
+          <header class="flex items-center justify-between">
+            <span class="font-label text-label-sm uppercase">INDOLIMA GROUP · 2027</span>
+            <span class="font-label text-label-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-sm">21</span>
+          </header>
+          <div class="flex flex-col gap-gutter-md my-auto">
+            <h2 class="font-display text-display-lg-mobile leading-none">GROWTH<br>BEYOND<br>EXPECTATION.</h2>
+            <div class="w-16 h-1.5 bg-light-secondary-container"></div>
+            <p class="font-body text-body-sm"><strong>WHO WE ARE:</strong> We carry our identity with courage, integrity, professionalism, and a shared ambition to create meaningful impact.</p>
+            <p class="font-body text-body-sm"><strong>HOW WE WORK:</strong> Safety · Integrity · Nimbleness · Commitment · Excellence · Respect · Empathy.</p>
+            <p class="font-headline text-title-md">KSATRIA BY IDENTITY. SINCERE BY ACTION.</p>
+          </div>
+          <footer class="border-t border-light-on-primary/20 pt-gutter-md">
+            <p class="font-label text-label-sm uppercase">ONE COMPANY · FIVE BUSINESS LINES · ONE INTEGRATED SOLUTION</p>
+          </footer>
+        </article>
+      </div>
+
+      <!-- SUBMIT BOOKLET TO HR SPREADSHEET -->
+      <div class="bg-light-surface border border-light-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase text-light-primary block">SELESAI MENGISI BOOKLET?</span>
+            <h3 class="font-headline text-headline-md text-light-primary">Kirim Isian Booklet ke Spreadsheet HR</h3>
+            <p id="booklet-submit-status" class="font-body text-body-sm text-light-on-surface-variant">
+              Seluruh isian True Colours, Refleksi SINCERE, Skor Misi, Stamp Passport, dan Janji 2027 akan dikirim ke spreadsheet terpisah untuk tim HR.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button id="btn-submit-booklet" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span>Submit Isian Booklet</span>
+            </button>
+            <a id="btn-open-pdf-booklet" href="#" target="_blank" rel="noopener noreferrer" hidden class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container hover:bg-accent-lime font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">picture_as_pdf</span>
+              <span>Unduh Booklet PDF Saya</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script data-stitch-original-script="a9154414e9c3ed9f===../../images/caricature_male_glasses.jpg|||2db30c043f1edb09===../../images/caricature_male_no_glasses.jpg|||a22ee3686c55e87a===../../images/caricature_female_hijab_glasses.jpg|||02184270606d416e===../../images/caricature_female_hijab_no_glasses.jpg|||5d2d2aa35467ae0f===../../images/caricature_female_glasses.jpg|||2fcfe76f7c1e6ead===../../images/caricature_female_no_glasses.jpg">
+    (function () {
+      const views = {
+        landing: document.getElementById('view-landing'),
+        schedule: document.getElementById('view-schedule'),
+        booklet: document.getElementById('view-booklet')
+      };
+      const viewTabs = Array.from(document.querySelectorAll('[data-view-btn]'));
+
+      // Edit mode toggle
+      const workspace = document.getElementById('hub-workspace');
+      const btnEdit = document.getElementById('btn-toggle-edit');
+      const labelEdit = document.getElementById('label-edit-mode');
+      let isEditMode = true;
+
+      function switchView(name) {
+        Object.entries(views).forEach(([k, el]) => {
+          el.hidden = k !== name;
+        });
+        viewTabs.forEach(tab => {
+          const active = tab.getAttribute('data-view-btn') === name;
+          if (active) {
+            tab.classList.add('bg-light-primary', 'text-light-on-primary');
+            tab.classList.remove('bg-light-surface-container', 'text-light-on-surface');
+          } else {
+            tab.classList.remove('bg-light-primary', 'text-light-on-primary');
+            tab.classList.add('bg-light-surface-container', 'text-light-on-surface');
+          }
+        });
+        if (btnEdit) btnEdit.hidden = name !== 'booklet';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      viewTabs.forEach(tab => tab.addEventListener('click', () => switchView(tab.getAttribute('data-view-btn'))));
+      document.querySelectorAll('[data-jump-view]').forEach(btn => {
+        btn.addEventListener('click', () => switchView(btn.getAttribute('data-jump-view')));
+      });
+
+      btnEdit.addEventListener('click', () => {
+        isEditMode = !isEditMode;
+        workspace.classList.toggle('edit-active', isEditMode);
+        document.querySelectorAll('.editable-field').forEach(el => {
+          el.setAttribute('contenteditable', isEditMode ? 'true' : 'false');
+        });
+        labelEdit.textContent = isEditMode ? 'Mode Edit: Aktif' : 'Mode Edit: Kunci';
+      });
+
+      // Day 1 / Day 2 tabs
+      const dayTabs = Array.from(document.querySelectorAll('[data-day-tab]'));
+      const day1 = document.getElementById('day-1-panel');
+      const day2 = document.getElementById('day-2-panel');
+      dayTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const day = tab.getAttribute('data-day-tab');
+          dayTabs.forEach(t => {
+            const active = t.getAttribute('data-day-tab') === day;
+            if (active) {
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+              t.classList.remove('text-light-on-surface');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('text-light-on-surface');
+            }
+          });
+          day1.hidden = day !== '1';
+          day2.hidden = day !== '2';
+        });
+      });
+
+      // Page 3 Caricature photo upload
+      const uploadInput = document.getElementById('upload-caricature');
+      const caricatureImg = document.getElementById('caricature-preview');
+      if (uploadInput && caricatureImg) {
+        uploadInput.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = (ev) => { caricatureImg.src = ev.target.result; };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      // Page 6 True Colours sliders
+      const tcSliders = Array.from(document.querySelectorAll('[data-hub-slider]'));
+      const leadingEl = document.getElementById('hub-leading-colour');
+      const supportingEl = document.getElementById('hub-supporting-colour');
+      function updateTrueColours() {
+        const scores = tcSliders.map(s => {
+          const key = s.getAttribute('data-hub-slider');
+          const val = parseInt(s.value, 10) || 0;
+          const out = document.getElementById('hub-score-' + key);
+          if (out) out.textContent = val;
+          return { key: key.toUpperCase(), val };
+        }).sort((a, b) => b.val - a.val);
+        if (leadingEl && scores[0]) leadingEl.textContent = scores[0].key;
+        if (supportingEl && scores[1]) supportingEl.textContent = scores[1].key;
+      }
+      tcSliders.forEach(s => s.addEventListener('input', updateTrueColours));
+
+      // Page 16 Achievement Passport stamps
+      const stamps = Array.from(document.querySelectorAll('.hub-stamp'));
+      const passportCountEl = document.getElementById('hub-passport-count');
+      function updatePassportCount() {
+        const count = stamps.filter(st => st.classList.contains('stamped')).length;
+        if (passportCountEl) passportCountEl.textContent = count + ' / ' + stamps.length + ' STAMP';
+      }
+      stamps.forEach(st => {
+        st.addEventListener('click', () => {
+          const isStamped = st.classList.toggle('stamped');
+          const statusEl = st.querySelector('.hub-stamp-status');
+          if (isStamped) {
+            st.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container', 'border-light-primary');
+            st.classList.remove('bg-light-surface-container-low', 'border-light-outline-variant');
+            if (statusEl) {
+              statusEl.textContent = 'TERCAPAI ✓';
+              statusEl.classList.remove('text-light-outline');
+            }
+          } else {
+            st.classList.remove('bg-light-secondary-container', 'text-light-on-secondary-container', 'border-light-primary');
+            st.classList.add('bg-light-surface-container-low', 'border-light-outline-variant');
+            if (statusEl) {
+              statusEl.textContent = 'TANDAI STAMP';
+              statusEl.classList.add('text-light-outline');
+            }
+          }
+          updatePassportCount();
+        });
+      });
+
+      // Pages 17-18 Interactive Mission Quiz
+      const quizOpts = Array.from(document.querySelectorAll('.hq-opt'));
+      const quizScoreEl = document.getElementById('hub-quiz-score');
+      const quizAnswers = {};
+      function updateQuizScore() {
+        const correct = Object.values(quizAnswers).filter(Boolean).length;
+        if (quizScoreEl) quizScoreEl.textContent = 'SKOR: ' + correct + ' / 7';
+      }
+      quizOpts.forEach(opt => {
+        opt.addEventListener('click', () => {
+          const qIdx = opt.getAttribute('data-hq');
+          const isOk = opt.getAttribute('data-ok') === 'true';
+          quizOpts.filter(o => o.getAttribute('data-hq') === qIdx).forEach(o => {
+            o.classList.remove(
+              'bg-light-secondary-container',
+              'text-light-on-secondary-container',
+              'border-light-primary',
+              'bg-light-error-container',
+              'text-light-on-error-container'
+            );
+            o.classList.add('bg-light-surface', 'border-light-outline-variant');
+          });
+          opt.classList.remove('bg-light-surface', 'border-light-outline-variant');
+          if (isOk) {
+            opt.classList.add('bg-light-secondary-container', 'text-light-on-secondary-container', 'border-light-primary');
+          } else {
+            opt.classList.add('bg-light-error-container', 'text-light-on-error-container');
+          }
+          quizAnswers[qIdx] = isOk;
+          updateQuizScore();
+        });
+      });
+
+      // Participant Selector & General Caricature Personalization
+      const GSHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/1lqLk3JeBc7LU_P5GNaivWk75yhbyYBWiEjW6t4D2geU/export?format=csv&gid=848291324';
+      let participants = [
+        { name: 'Raka Pratama', unit: 'Indonesia5 Communications', gender: 'male', glasses: false, hijab: false },
+        { name: 'Dimas Wijaya', unit: 'IndoSakti Communications', gender: 'male', glasses: true, hijab: false },
+        { name: 'Nadia Kusuma', unit: 'Indolima Perkasa', gender: 'female', glasses: false, hijab: false },
+        { name: 'Clarissa Putri', unit: 'Indo Integritas Perkasa', gender: 'female', glasses: true, hijab: false },
+        { name: 'Siti Rahma', unit: 'Noodigital Teknologi Perkasa', gender: 'female', glasses: false, hijab: true },
+        { name: 'AuliaZahra', unit: 'Indonesia5 Communications', gender: 'female', glasses: true, hijab: true }
+      ];
+
+      const searchEl = document.getElementById('participant-search');
+      const selectEl = document.getElementById('participant-select');
+      const page3Name = document.getElementById('page3-name');
+      const page3Unit = document.getElementById('page3-unit');
+      const hijabWrap = document.getElementById('hijab-control-wrap');
+      const genderBtns = Array.from(document.querySelectorAll('[data-avatar-gender]'));
+      const glassesBtns = Array.from(document.querySelectorAll('[data-avatar-glasses]'));
+      const hijabBtns = Array.from(document.querySelectorAll('[data-avatar-hijab]'));
+      const btnSync = document.getElementById('btn-sync-gsheet');
+      const btnTogglePaste = document.getElementById('btn-toggle-paste');
+      const pastePanel = document.getElementById('gsheet-paste-panel');
+      const pasteInput = document.getElementById('gsheet-paste-input');
+      const btnApplyPaste = document.getElementById('btn-apply-paste');
+      const gsheetStatus = document.getElementById('gsheet-status');
+
+      let avatarState = { gender: 'male', glasses: false, hijab: false };
+
+      function getCaricaturePath(state) {
+        if (state.gender === 'male') {
+          return state.glasses ? 'https://lh3.googleusercontent.com/aida/ALJJyrA-4EH-P1JyYpoosd00pdSdoIwadLZrxIvaELVNJ0r8GVHZiUmJjXOs8gI-EQAgnw2PxRfb1jyoCllp5KbGY3KSfRvaKVI7Vk4lEYajXOelBJeCB2RPaCq5jQ6sJc8FeveaL6VlXDczyuhVVje5Aw3hbSJDT5JF8RugSM1dJMWgjNdqDczEsHT9AFrpKCIRtgFrF395Oc1dnKid9vRbeqwOd4z5h-7Xr2YzjlMcEXkYT-2MkpL66upgNgpeGWMKmg6Y' : 'https://lh3.googleusercontent.com/aida/ALJJyrAxeJ_ydTfuPtI6SRYEaY_MOhwFfHfA_eeEz6eTtMWINygHrxVjNsnyyFVRWmEKdopL3EBZn8ohcpjBNG0DDI5wvQOzxe4jeaHL7pJXlhh9KrtxdM6CifaXG2Cqo5j8lr9mJF-Svr5nmd_XfhDsYmyWs33P7R6oSasJM_SlEqD2jr8IYL94Rymr7jJj5w26YD4bG_OEvGZBMiEEONWS7isqru5cnOTZTq55-HTpp-BSKjQBQxlJm2CDcXEXVllwXw8LFpkH';
+        }
+        if (state.hijab) {
+          return state.glasses ? 'https://lh3.googleusercontent.com/aida/ALJJyrCV5sKIzdgx1rA2MAktNVVj7IfDClv15ZBa_RoNrTigzPJaGJpM__3ZeaXYI8pKjKP3Dluum8RIpRPlDfIqPKkcx4uqzXmkRE7Q37GXFDWFFiKkbI5J_F3QWcDzMsV-Ey-UECis7fciXwPITcFv9AB4PQI4coFrV9EiUhUD6MJJMadeh4UuFMKQqbjWLOTI3wWhdg0PksUY3DQkViB0dGypZ5xRmHXpPFh7lP1xm7A25k0fLSU1g_b1OWFRhyNzbP7jRWHnFPyVgQM' : 'https://lh3.googleusercontent.com/aida/ALJJyrAoEKvfyNW08M_9vRkxNG3jWkjBPK3xJPoJL9aL9G2JqPaJOscE7o8AbGVtrD-IgCcrc2-FMmF4qaKRidNtNxWZnQ_GrSzwJLgi9byEXPeCW2Stm5qxbxT1sWZW7fxXZbLeWZ0tt_ooGyEzaK-bkIugIkq_K3nvfFnjE3_TNyoDiGMo-40ED6awGDm-oVnPD3PqAVtYLECeZU8dC7eiYD9BErGL9lDYyj5M4wwmU4DAT0gaiO-_MjXz8T88fPrAJs_qdD__wS6w656gET09';
+        }
+        return state.glasses ? 'https://lh3.googleusercontent.com/aida/ALJJyrCSHMGEvYSRojzzJQOixNpu513sGTn3gi2HfZeSeVi9DYyhnyCh2Cl_ImyVZ8BkuOZUefueT3HQE_LUYXT4sAjkzkxkSWb-_qswBcDSU9hyAMp9bXCtoUgZDSoQtRlalT4JknLxnp8N0gbmZGFlOgvo-r6eNH0x1iMt31x58WCEAKLlWTm__n7XsQ24Lv75oXZo-nncslrtWrVO4oClN9Nc4gP-jlUpuo26mCVR36-NDP_wwWz1qZa08X2RjXenBSQkL4A' : 'https://lh3.googleusercontent.com/aida/ALJJyrDPrKLb8g6ei57XquHj5CS6HWq-LLJigprD7b___VYlO5g4PNORiFJfn8VH491Ox4C1DroqcSAtmSwM0RylwoqowoEtMr34R0Li9LeGV5A-TxmxviOfDPZa-qOw_s1K1Ge83uAwjcUSIJ6Egdd2KkPIY_aCJiHiWU4UoZEdgoHC9_q4_r_VZmUeFGljbuFRfuwyQR947O1f2eOx5wlmsPSrVyw5ReADW-_cTogGbnIrjzyCjDp_lSjEtHhmL1wNyxvzmUFeWEw';
+      }
+
+      function syncToggleButtons(btns, attr, currentVal) {
+        btns.forEach(b => {
+          const match = String(b.getAttribute(attr)) === String(currentVal);
+          if (match) {
+            b.classList.add('bg-light-primary', 'text-light-on-primary');
+            b.classList.remove('text-light-on-surface');
+          } else {
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('text-light-on-surface');
+          }
+        });
+      }
+
+      function applyAvatarState() {
+        if (hijabWrap) hijabWrap.hidden = avatarState.gender !== 'female';
+        syncToggleButtons(genderBtns, 'data-avatar-gender', avatarState.gender);
+        syncToggleButtons(glassesBtns, 'data-avatar-glasses', avatarState.glasses);
+        syncToggleButtons(hijabBtns, 'data-avatar-hijab', avatarState.hijab);
+        if (caricatureImg) caricatureImg.src = getCaricaturePath(avatarState);
+      }
+
+      function selectParticipant(p) {
+        if (!p) return;
+        if (page3Name) page3Name.textContent = p.name;
+        if (page3Unit && p.unit) page3Unit.textContent = p.unit;
+        avatarState = {
+          gender: p.gender === 'female' ? 'female' : 'male',
+          glasses: Boolean(p.glasses),
+          hijab: p.gender === 'female' ? Boolean(p.hijab) : false
+        };
+        applyAvatarState();
+      }
+
+      function renderParticipantOptions(filterText) {
+        if (!selectEl) return;
+        const q = (filterText || '').trim().toLowerCase();
+        const filtered = participants.filter(p => p.name.toLowerCase().includes(q) || (p.unit || '').toLowerCase().includes(q));
+        selectEl.innerHTML = '';
+        filtered.forEach((p) => {
+          const opt = document.createElement('option');
+          opt.value = p.name;
+          opt.textContent = p.unit ? (p.name + ' — ' + p.unit) : p.name;
+          selectEl.appendChild(opt);
+        });
+        if (filtered.length > 0) {
+          selectParticipant(filtered[0]);
+        }
+      }
+
+      function parseTableLines(raw) {
+        const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        const parsed = [];
+        lines.forEach((line, idx) => {
+          const cols = line.split(/[\t,;]/).map(c => c.trim().replace(/^"|"$/g, ''));
+          if (!cols[0]) return;
+          if (idx === 0 && /^(nama|name|no)$/i.test(cols[0])) return;
+          const name = cols[0];
+          const unit = cols[1] || 'Indolima Group';
+          const genderRaw = (cols[2] || '').toLowerCase();
+          const glassesRaw = (cols[3] || '').toLowerCase();
+          const hijabRaw = (cols[4] || '').toLowerCase();
+          const isFemale = /wanita|perempuan|female|p|w/i.test(genderRaw);
+          const hasGlasses = /ya|yes|true|kacamata|1/i.test(glassesRaw);
+          const hasHijab = isFemale && /ya|yes|true|hijab|jilbab|1/i.test(hijabRaw);
+          parsed.push({ name, unit, gender: isFemale ? 'female' : 'male', glasses: hasGlasses, hijab: hasHijab });
+        });
+        return parsed;
+      }
+
+      if (selectEl) {
+        selectEl.addEventListener('change', () => {
+          const chosen = participants.find(p => p.name === selectEl.value);
+          selectParticipant(chosen);
+        });
+      }
+      if (searchEl) {
+        searchEl.addEventListener('input', () => renderParticipantOptions(searchEl.value));
+      }
+      genderBtns.forEach(b => b.addEventListener('click', () => {
+        avatarState.gender = b.getAttribute('data-avatar-gender');
+        if (avatarState.gender === 'male') avatarState.hijab = false;
+        applyAvatarState();
+      }));
+      glassesBtns.forEach(b => b.addEventListener('click', () => {
+        avatarState.glasses = b.getAttribute('data-avatar-glasses') === 'true';
+        applyAvatarState();
+      }));
+      hijabBtns.forEach(b => b.addEventListener('click', () => {
+        avatarState.hijab = b.getAttribute('data-avatar-hijab') === 'true';
+        applyAvatarState();
+      }));
+
+      if (btnTogglePaste && pastePanel) {
+        btnTogglePaste.addEventListener('click', () => {
+          pastePanel.hidden = !pastePanel.hidden;
+        });
+      }
+      if (btnApplyPaste && pasteInput) {
+        btnApplyPaste.addEventListener('click', () => {
+          const list = parseTableLines(pasteInput.value);
+          if (list.length > 0) {
+            participants = list;
+            renderParticipantOptions(searchEl ? searchEl.value : '');
+            if (gsheetStatus) gsheetStatus.textContent = list.length + ' peserta berhasil dimuat.';
+          } else if (gsheetStatus) {
+            gsheetStatus.textContent = 'Format belum terbaca. Pastikan minimal ada nama peserta.';
+          }
+        });
+      }
+      if (btnSync) {
+        btnSync.addEventListener('click', async () => {
+          if (pastePanel) pastePanel.hidden = false;
+          if (gsheetStatus) gsheetStatus.textContent = 'Menghubungkan ke Google Sheet...';
+          try {
+            const res = await fetch(GSHEET_CSV_URL);
+            if (!res.ok) throw new Error('Akses terbatas');
+            const csvText = await res.text();
+            const list = parseTableLines(csvText);
+            if (list.length > 0) {
+              participants = list;
+              renderParticipantOptions('');
+              if (gsheetStatus) gsheetStatus.textContent = list.length + ' peserta tersinkron dari Google Sheet.';
+            } else {
+              throw new Error('Kosong');
+            }
+          } catch (err) {
+            if (gsheetStatus) gsheetStatus.textContent = 'Sheet perlu akses publik atau silakan tempel daftar nama di kolom di atas.';
+          }
+        });
+      }
+
+      renderParticipantOptions('');
+
+      // Participant Guide checklist counter inside #view-schedule
+      const guideBoxes = Array.from(document.querySelectorAll('.hub-guide-box'));
+      const guideProgress = document.getElementById('hub-checklist-progress');
+      function updateGuideChecklist() {
+        const checked = guideBoxes.filter(cb => cb.checked).length;
+        if (guideProgress) guideProgress.textContent = checked + ' / ' + guideBoxes.length + ' SIAP';
+      }
+      guideBoxes.forEach(cb => cb.addEventListener('change', updateGuideChecklist));
+
+      // Editable Booklet Submission to Separate HR Spreadsheet
+      const HR_STORAGE_KEY = 'indolima_2027_hr_submissions_v1';
+
+      function saveHrRow(entry) {
+        try {
+          const raw = localStorage.getItem(HR_STORAGE_KEY);
+          const rows = raw ? JSON.parse(raw) : [];
+          const list = Array.isArray(rows) ? rows : [];
+          const idx = list.findIndex(r => r.name && r.name.toLowerCase() === entry.name.toLowerCase());
+          if (idx >= 0) list[idx] = entry;
+          else list.unshift(entry);
+          localStorage.setItem(HR_STORAGE_KEY, JSON.stringify(list));
+        } catch (e) {}
+      }
+
+      function readText(id, fallback = '-') {
+        const el = document.getElementById(id);
+        if (!el) return fallback;
+        const val = ('value' in el && el.tagName !== 'BUTTON') ? el.value : el.textContent;
+        const clean = (val || '').replace(/\s+/g, ' ').trim();
+        return clean || fallback;
+      }
+
+      function collectBookletData() {
+        const now = new Date();
+        const pad = n => String(n).padStart(2, '0');
+        const timestamp = pad(now.getDate()) + '/' + pad(now.getMonth() + 1) + '/' + now.getFullYear() + ' ' + pad(now.getHours()) + ':' + pad(now.getMinutes());
+
+        const orange = parseInt(readText('hub-score-orange', '0'), 10) || 0;
+        const gold = parseInt(readText('hub-score-gold', '0'), 10) || 0;
+        const green = parseInt(readText('hub-score-green', '0'), 10) || 0;
+        const blue = parseInt(readText('hub-score-blue', '0'), 10) || 0;
+
+        const quizScore = Object.values(quizAnswers).filter(Boolean).length;
+        const stampText = readText('hub-passport-count', '0');
+        const stampCount = parseInt(stampText, 10) || 0;
+
+        const sincereKeys = [
+          ['S', 'checkin-safety'],
+          ['I', 'checkin-integrity'],
+          ['N', 'checkin-nimbleness'],
+          ['C', 'checkin-commitment'],
+          ['E', 'checkin-excellence'],
+          ['R', 'checkin-respect'],
+          ['E', 'checkin-empathy']
+        ];
+        const sincereSummary = sincereKeys.map(([lbl, id]) => lbl + ':' + readText(id, '-')).join(' | ');
+
+        const actions = [
+          '1. ' + readText('promise-action-1', '-'),
+          '2. ' + readText('promise-action-2', '-'),
+          '3. ' + readText('promise-action-3', '-')
+        ].join(' · ');
+
+        return {
+          timestamp,
+          name: readText('page3-name', 'Peserta Convention'),
+          unit: readText('page3-unit', '-'),
+          leading: readText('hub-leading-colour', '-'),
+          supporting: readText('hub-supporting-colour', '-'),
+          orange,
+          gold,
+          green,
+          blue,
+          quizScore,
+          stampCount,
+          mantra: readText('page3-mantra', '-'),
+          promise: readText('promise-statement', '-'),
+          actions,
+          sincereSummary,
+          buddy: readText('promise-buddy', '-'),
+          promiseDate: readText('promise-date', '-')
+        };
+      }
+
+      const HR_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbzAGYyRBv1sJg3xuU6GPpUkYBudR5cWyByGIZwr6z23D2iBq2qAG5wwC1p8CrzeLn6K/exec';
+      const btnSubmitBooklet = document.getElementById('btn-submit-booklet');
+      const btnOpenPdf = document.getElementById('btn-open-pdf-booklet');
+      const submitStatus = document.getElementById('booklet-submit-status');
+
+      if (btnSubmitBooklet) {
+        btnSubmitBooklet.addEventListener('click', async () => {
+          const entry = collectBookletData();
+          saveHrRow(entry);
+
+          if (btnOpenPdf) btnOpenPdf.hidden = true;
+          if (submitStatus) submitStatus.textContent = 'Mengirim isian booklet "' + entry.name + '" & membuat PDF pribadi...';
+          try {
+            await fetch(HR_WEBHOOK_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(entry)
+            });
+            if (btnOpenPdf) {
+              btnOpenPdf.href = HR_WEBHOOK_URL + '?action=pdf&name=' + encodeURIComponent(entry.name);
+              btnOpenPdf.hidden = false;
+            }
+            if (submitStatus) submitStatus.textContent = 'Berhasil! Isian booklet "' + entry.name + '" sudah masuk ke Rekap HR dan booklet PDF Anda siap diunduh.';
+          } catch (err) {
+            if (submitStatus) submitStatus.textContent = 'Isian "' + entry.name + '" tersimpan lokal, namun koneksi ke Google Sheet terganggu. Silakan coba submit ulang beberapa saat lagi.';
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
